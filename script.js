@@ -1,4 +1,5 @@
-let currentLanguage = "en";
+// Utilize localStorage so language choice persists across all pages automatically
+let currentLanguage = localStorage.getItem("sikhSphereLang") || "en";
 
 const translations = {
     // Punjabi Alphabet section
@@ -60,6 +61,17 @@ const translations = {
     "Remembered for defending religious freedom and standing against oppression.": "ਧਾਰਮਿਕ ਆਜ਼ਾਦੀ ਦੀ ਰੱਖਿਆ ਅਤੇ ਜ਼ੁਲਮ ਦੇ ਵਿਰੁੱਧ ਖੜ੍ਹੇ ਹੋਣ ਲਈ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।",
     "Founded the Khalsa and declared Guru Granth Sahib Ji as the eternal Guru of the Sikhs.": "ਖਾਲਸਾ ਪੰਥ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ ਅਤੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਨੂੰ ਸਿੱਖਾਂ ਦਾ ਸਦੀਵੀ ਗੁਰੂ ਘੋਸ਼ਿਤ ਕੀਤਾ।",
     "After Guru Gobind Singh Ji, the Guru Granth Sahib Ji became the eternal Guru of the Sikhs.": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਤੋਂ ਬਾਅਦ, ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਸਿੱਖਾਂ ਦੇ ਸਦੀਵੀ ਗੁਰੂ ਬਣੇ।",
+    
+    // Guru Granth Sahib Ji new card/page items
+    "Eternal Guru": "ਸਦੀਵੀ ਗੁਰੂ",
+    "Guru Granth Sahib Ji": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+    "The eternal, living Guru of the Sikhs, containing the spiritual wisdom of the Gurus and saints.": "ਸਿੱਖਾਂ ਦੇ ਸਦੀਵੀ, ਜਾਗਤ ਜੋਤ ਗੁਰੂ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਗੁਰੂਆਂ ਅਤੇ ਸੰਤਾਂ ਦਾ ਆਤਮਕ ਗਿਆਨ ਦਰਜ ਹੈ।",
+    "The Living Guru": "ਜਾਗਤ ਜੋਤ ਗੁਰੂ",
+    "In 1708, Guru Gobind Singh Ji transferred the Guruship to the holy scripture, declaring it the eternal Guru of the Sikhs. It is not just a book, but the living embodiment of the Gurus' wisdom.": "1708 ਵਿੱਚ, ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਗੁਰਗੱਦੀ ਪਵਿੱਤਰ ਗ੍ਰੰਥ ਨੂੰ ਸੌਂਪ ਦਿੱਤੀ ਅਤੇ ਇਸਨੂੰ ਸਿੱਖਾਂ ਦਾ ਸਦੀਵੀ ਗੁਰੂ ਐਲਾਨ ਦਿੱਤਾ। ਇਹ ਸਿਰਫ਼ ਇੱਕ ਕਿਤਾਬ ਨਹੀਂ ਹੈ, ਬਲਕਿ ਗੁਰੂਆਂ ਦੇ ਗਿਆਨ ਦਾ ਜਿਉਂਦਾ ਜਾਗਦਾ ਸਰੂਪ ਹੈ।",
+    "Universal Message": "ਸਰਬ-ਸਾਂਝਾ ਸੰਦੇਸ਼",
+    "It contains the writings of six Sikh Gurus, along with hymns from various Hindu and Muslim saints (Bhagats). This reflects the core Sikh value of equality and respect for all spiritual truths.": "ਇਸ ਵਿੱਚ ਛੇ ਸਿੱਖ ਗੁਰੂਆਂ ਦੀ ਬਾਣੀ ਦੇ ਨਾਲ-ਨਾਲ ਵੱਖ-ਵੱਖ ਹਿੰਦੂ ਅਤੇ ਮੁਸਲਮਾਨ ਸੰਤਾਂ (ਭਗਤਾਂ) ਦੀ ਬਾਣੀ ਵੀ ਸ਼ਾਮਲ ਹੈ। ਇਹ ਸਮਾਨਤਾ ਅਤੇ ਸਾਰੇ ਆਤਮਕ ਸੱਚਾਂ ਲਈ ਸਤਿਕਾਰ ਦੇ ਮੁੱਖ ਸਿੱਖ ਮੁੱਲ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।",
+    "Respect and Protocol": "ਸਤਿਕਾਰ ਅਤੇ ਮਰਿਆਦਾ",
+    "Sikhs treat Guru Granth Sahib Ji with the highest royal respect. It rests on a throne (Takht), is fanned with a Chaur Sahib, and has a daily routine of waking up (Prakash) and resting (Sukhasan).": "ਸਿੱਖ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਸ਼ਾਹੀ ਸਤਿਕਾਰ ਕਰਦੇ ਹਨ। ਇਹ ਤਖ਼ਤ 'ਤੇ ਬਿਰਾਜਮਾਨ ਹੁੰਦੇ ਹਨ, ਚੌਰ ਸਾਹਿਬ ਦੀ ਸੇਵਾ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਜਾਗਣ (ਪ੍ਰਕਾਸ਼) ਅਤੇ ਆਰਾਮ ਕਰਨ (ਸੁਖਾਸਣ) ਦੀ ਰੋਜ਼ਾਨਾ ਮਰਿਆਦਾ ਹੁੰਦੀ ਹੈ।",
 
     // Mool Mantar section
     "Mool Mantar": "ਮੂਲ ਮੰਤਰ",
@@ -75,19 +87,26 @@ const translations = {
     "Known through the Guru’s grace.": "ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।",
     "Simple summary: The Mool Mantar describes the One Creator as truthful, fearless, without hate, timeless, unborn, self-existent, and known through the Guru’s grace.": "ਸੌਖਾ ਸਾਰ: ਮੂਲ ਮੰਤਰ ਇੱਕ ਰਚਨਹਾਰ ਨੂੰ ਸੱਚਾ, ਨਿਰਭਉ, ਨਿਰਵੈਰ, ਅਕਾਲ, ਅਜੂਨੀ, ਸੈਭੰ, ਅਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਜਾਣਿਆ ਜਾਣ ਵਾਲਾ ਦੱਸਦਾ ਹੈ।",
 
-    // Topics section
+    // Topics & New Homepage section
     "What You Can Learn": "ਤੁਸੀਂ ਕੀ ਸਿੱਖ ਸਕਦੇ ਹੋ",
+    "Start Learning": "ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ",
     "Sikh Sphere is a learning hub for Punjabi language, Sikhi, Gurbani, and Sikh history.": "ਸਿੱਖ ਸਫੀਅਰ ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਸਿੱਖੀ, ਗੁਰਬਾਣੀ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਲਈ ਇੱਕ ਸਿੱਖਣ ਵਾਲਾ ਕੇਂਦਰ ਹੈ।",
+    "Choose a beginner-friendly topic below to start learning Punjabi, Sikhi, Gurbani, or Sikh history.": "ਪੰਜਾਬੀ, ਸਿੱਖੀ, ਗੁਰਬਾਣੀ, ਜਾਂ ਸਿੱਖ ਇਤਿਹਾਸ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਵਿਸ਼ਿਆਂ ਵਿੱਚੋਂ ਚੁਣੋ।",
     "Punjabi": "ਪੰਜਾਬੀ",
     "Learn basic Punjabi words, letters, meanings, and phrases.": "ਬੁਨਿਆਦੀ ਪੰਜਾਬੀ ਸ਼ਬਦ, ਅੱਖਰ, ਅਰਥ, ਅਤੇ ਵਾਕਾਂਸ਼ ਸਿੱਖੋ।",
+    "Learn Gurmukhi letters, vowel marks, and basic Punjabi reading.": "ਗੁਰਮੁਖੀ ਅੱਖਰ, ਲਗਾਂ ਮਾਤਰਾਂ, ਅਤੇ ਬੁਨਿਆਦੀ ਪੰਜਾਬੀ ਪੜ੍ਹਨਾ ਸਿੱਖੋ।",
     "Gurbani": "ਗੁਰਬਾਣੀ",
     "Understand Gurbani lines, terms, and deeper meanings simply.": "ਗੁਰਬਾਣੀ ਦੀਆਂ ਲਾਈਨਾਂ, ਸ਼ਬਦਾਂ, ਅਤੇ ਡੂੰਘੇ ਅਰਥਾਂ ਨੂੰ ਸੌਖੇ ਤਰੀਕੇ ਨਾਲ ਸਮਝੋ।",
+    "Mool Mantar Meaning": "ਮੂਲ ਮੰਤਰ ਦੇ ਅਰਥ",
+    "Understand the Mool Mantar with Gurmukhi, pronunciation, and English meaning.": "ਗੁਰਮੁਖੀ, ਉਚਾਰਨ, ਅਤੇ ਅਰਥਾਂ ਨਾਲ ਮੂਲ ਮੰਤਰ ਨੂੰ ਸਮਝੋ।",
     "Sikh History": "ਸਿੱਖ ਇਤਿਹਾਸ",
     "Learn about the Gurus, Sikh events, and important places.": "ਗੁਰੂ ਸਾਹਿਬਾਨ, ਸਿੱਖ ਘਟਨਾਵਾਂ, ਅਤੇ ਮਹੱਤਵਪੂਰਨ ਸਥਾਨਾਂ ਬਾਰੇ ਸਿੱਖੋ।",
+    "Learn the names, order, and simple history of the Sikh Gurus.": "ਸਿੱਖ ਗੁਰੂਆਂ ਦੇ ਨਾਮ, ਕ੍ਰਮ, ਅਤੇ ਸੌਖਾ ਇਤਿਹਾਸ ਸਿੱਖੋ।",
+    "Explore a simple timeline of major Sikh history events.": "ਮੁੱਖ ਸਿੱਖ ਇਤਿਹਾਸਕ ਘਟਨਾਵਾਂ ਦੀ ਸੌਖੀ ਝਲਕ ਵੇਖੋ।",
     "Sikh Concepts": "ਸਿੱਖ ਵਿਚਾਰ",
     "Understand ideas like Ik Oankar, Mool Mantar, Seva, and Simran.": "ਇਕ ਓਅੰਕਾਰ, ਮੂਲ ਮੰਤਰ, ਸੇਵਾ, ਅਤੇ ਸਿਮਰਨ ਵਰਗੇ ਵਿਚਾਰਾਂ ਨੂੰ ਸਮਝੋ।",
 
-    // Sikh History section - shorter important labels
+    // Sikh History section
     "A Simple Overview": "ਇੱਕ ਸੌਖੀ ਝਲਕ",
     "Birth of Guru Nanak Dev Ji": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਜਨਮ",
     "Growth of the Sikh Community": "ਸਿੱਖ ਕੌਮ ਦਾ ਵਿਕਾਸ",
@@ -125,7 +144,7 @@ function normalizeText(text) {
 }
 
 function translatePage() {
-    const allElements = document.querySelectorAll("h1, h2, h3, h4, p, button, div, span");
+    const allElements = document.querySelectorAll("h1, h2, h3, h4, p, button, a, div, span");
 
     allElements.forEach((element) => {
         // Skip containers that have child elements, unless they have data-en/data-pa
@@ -164,58 +183,11 @@ function translatePage() {
 
 function toggleLanguage() {
     currentLanguage = currentLanguage === "en" ? "pa" : "en";
+    localStorage.setItem("sikhSphereLang", currentLanguage); // Persist user choice
     translatePage();
 }
 
-function setActiveNav(sectionId) {
-    const navButtons = document.querySelectorAll(".nav-link");
-
-    navButtons.forEach((button) => {
-        button.classList.remove("active-nav");
-
-        if (button.dataset.section === sectionId) {
-            button.classList.add("active-nav");
-        }
-    });
-}
-
-function showHome() {
-    const homePage = document.getElementById("home-page");
-    const contentSections = document.querySelectorAll(".content-section");
-
-    contentSections.forEach((section) => {
-        section.classList.remove("active");
-    });
-
-    homePage.style.display = "block";
-    setActiveNav("home");
-
-    window.scrollTo(0, 0);
-    translatePage();
-}
-
-function showSection(sectionId) {
-    const homePage = document.getElementById("home-page");
-    const contentSections = document.querySelectorAll(".content-section");
-
-    homePage.style.display = "none";
-
-    contentSections.forEach((section) => {
-        section.classList.remove("active");
-    });
-
-    const selectedSection = document.getElementById(sectionId);
-
-    if (selectedSection) {
-        selectedSection.classList.add("active");
-    }
-
-    setActiveNav(sectionId);
-
-    window.scrollTo(0, 0);
-    translatePage();
-}
-
+// Translate page immediately on load based on localStorage preference
 document.addEventListener("DOMContentLoaded", () => {
     translatePage();
 });

@@ -2,21 +2,37 @@
 <html lang="en">
 
 <head>
-    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N7BND2258Q"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-N7BND2258Q');
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Sikh Sphere",
+      "url": "https://sikhsphere.com/",
+      "description": "A beginner-friendly website for learning Punjabi, Gurmukhi, Gurbani meanings, Sikh history, and Sikh concepts.",
+      "logo": "https://sikhsphere.com/images/sikh-sphere-logo.png",
+      "sameAs": []
+    }
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sikh Sphere | Learn Punjabi, Sikhi, Gurbani & Sikh History</title>
-    <meta name="description"
-        content="Sikh Sphere is a beginner-friendly website for learning Punjabi, Gurmukhi, Gurbani meanings, Sikh history, and important Sikh concepts.">
+    <meta name="description" content="Sikh Sphere is a beginner-friendly website for learning Punjabi, Gurmukhi, Gurbani meanings, Sikh history, and important Sikh concepts.">
+    <link rel="canonical" href="https://sikhsphere.com/">
+
+    <meta property="og:title" content="Sikh Sphere | Learn Punjabi, Sikhi, Gurbani & Sikh History">
+    <meta property="og:description" content="A beginner-friendly website for learning Punjabi, Gurmukhi, Gurbani meanings, Sikh history, and Sikh concepts.">
+    <meta property="og:url" content="https://sikhsphere.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://sikhsphere.com/images/sikh-sphere-logo.png">
 
     <link rel="icon" type="image/png" href="/images/favicon.png?v=10">
     <link rel="shortcut icon" type="image/png" href="/images/favicon.png?v=10">
@@ -28,54 +44,28 @@
 <body>
 
     <header>
-        <div class="logo" onclick="showHome()">
+        <a class="logo" href="/" style="text-decoration: none; color: white;">
             <div class="logo-circle">
                 <img src="images/sikh-sphere-logo.png" alt="Sikh Sphere logo">
             </div>
             <span>Sikh Sphere</span>
-        </div>
+        </a>
 
         <nav>
-            <button class="nav-link active-nav" data-section="home" onclick="showHome()" data-en="Home" data-pa="ਘਰ">
-                Home
-            </button>
-
-            <button class="nav-link" data-section="punjabi-alphabet" onclick="showSection('punjabi-alphabet')"
-                data-en="Punjabi Alphabet" data-pa="ਪੰਜਾਬੀ ਅੱਖਰ">
-                Punjabi Alphabet
-            </button>
-
-            <button class="nav-link" data-section="gurus" onclick="showSection('gurus')" data-en="Gurus" data-pa="ਗੁਰੂ">
-                Gurus
-            </button>
-
-            <button class="nav-link" data-section="mool-mantar" onclick="showSection('mool-mantar')"
-                data-en="Mool Mantar" data-pa="ਮੂਲ ਮੰਤਰ">
-                Mool Mantar
-            </button>
-
-            <button class="nav-link" data-section="sikh-history" onclick="showSection('sikh-history')"
-                data-en="Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ">
-                Sikh History
-            </button>
-
-            <button class="nav-link" data-section="topics" onclick="showSection('topics')" data-en="Topics"
-                data-pa="ਵਿਸ਼ੇ">
-                Topics
-            </button>
-
-            <button class="nav-link" data-section="about" onclick="showSection('about')" data-en="About" data-pa="ਬਾਰੇ">
-                About
-            </button>
-
+            <a class="nav-link active-nav" href="/" data-en="Home" data-pa="ਘਰ">Home</a>
+            <a class="nav-link" href="/punjabi-alphabet.html" data-en="Punjabi Alphabet" data-pa="ਪੰਜਾਬੀ ਅੱਖਰ">Punjabi Alphabet</a>
+            <a class="nav-link" href="/10-sikh-gurus.html" data-en="Gurus" data-pa="ਗੁਰੂ">Gurus</a>
+            <a class="nav-link" href="/mool-mantar-meaning.html" data-en="Mool Mantar" data-pa="ਮੂਲ ਮੰਤਰ">Mool Mantar</a>
+            <a class="nav-link" href="/sikh-history.html" data-en="Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ">Sikh History</a>
+            <a class="nav-link" href="/topics.html" data-en="Topics" data-pa="ਵਿਸ਼ੇ">Topics</a>
+            <a class="nav-link" href="/about.html" data-en="About" data-pa="ਬਾਰੇ">About</a>
             <button class="language-toggle" onclick="toggleLanguage()">ਪੰਜਾਬੀ</button>
         </nav>
     </header>
 
     <main id="home-page">
-        <section class="hero hero-with-image">
-            <img class="hero-bg-image" src="images/golden-temple-hero.jpg" alt="">
-
+        
+        <section class="hero">
             <div class="hero-text">
                 <h1 data-en="Learn Punjabi, Sikhi, and Sikh History Simply."
                     data-pa="ਪੰਜਾਬੀ, ਸਿੱਖੀ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਆਸਾਨੀ ਨਾਲ ਸਿੱਖੋ।">
@@ -87,938 +77,39 @@
                     Sikh Sphere is a simple learning space for Punjabi basics,
                     Gurbani meanings, Sikh history, and important Sikh concepts.
                 </p>
-
-                <button class="button" onclick="showSection('punjabi-alphabet')"
-                    data-en="Start With the Punjabi Alphabet" data-pa="ਪੰਜਾਬੀ ਅੱਖਰਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ">
-                    Start With the Punjabi Alphabet
-                </button>
             </div>
         </section>
-    </main>
 
-    <section id="punjabi-alphabet" class="content-section">
-        <h2 class="section-title" data-en="Punjabi Alphabet" data-pa="ਪੰਜਾਬੀ ਅੱਖਰ">Punjabi Alphabet</h2>
-
-        <p class="section-subtitle"
-            data-en="The Punjabi language is commonly written using the Gurmukhi script. These are the traditional 35 letters, often called the 35 Akhar."
-            data-pa="ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਆਮ ਤੌਰ ਤੇ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਰਵਾਇਤੀ 35 ਅੱਖਰ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ 35 ਅੱਖਰ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।">
-            The Punjabi language is commonly written using the Gurmukhi script.
-            These are the traditional 35 letters, often called the 35 Akhar.
-        </p>
-
-        <div class="alphabet-container">
-            <div class="alphabet-grid">
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ੳ</div>
-                    <div class="romanized-letter">Oorha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਅ</div>
-                    <div class="romanized-letter">Airha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ੲ</div>
-                    <div class="romanized-letter">Eerhi</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਸ</div>
-                    <div class="romanized-letter">Sassa</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਹ</div>
-                    <div class="romanized-letter">Haha</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਕ</div>
-                    <div class="romanized-letter">Kakka</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਖ</div>
-                    <div class="romanized-letter">Khakha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਗ</div>
-                    <div class="romanized-letter">Gagga</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਘ</div>
-                    <div class="romanized-letter">Ghagha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਙ</div>
-                    <div class="romanized-letter">Ngaanga</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਚ</div>
-                    <div class="romanized-letter">Chacha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਛ</div>
-                    <div class="romanized-letter">Chhachha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਜ</div>
-                    <div class="romanized-letter">Jajja</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਝ</div>
-                    <div class="romanized-letter">Jhajha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਞ</div>
-                    <div class="romanized-letter">Nyanha</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਟ</div>
-                    <div class="romanized-letter">Tainka</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਠ</div>
-                    <div class="romanized-letter">Thatha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਡ</div>
-                    <div class="romanized-letter">Dadda</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਢ</div>
-                    <div class="romanized-letter">Dhadha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਣ</div>
-                    <div class="romanized-letter">Nanha</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਤ</div>
-                    <div class="romanized-letter">Tatta</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਥ</div>
-                    <div class="romanized-letter">Thatha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਦ</div>
-                    <div class="romanized-letter">Dadda</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਧ</div>
-                    <div class="romanized-letter">Dhadha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਨ</div>
-                    <div class="romanized-letter">Nanna</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਪ</div>
-                    <div class="romanized-letter">Pappa</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਫ</div>
-                    <div class="romanized-letter">Phapha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਬ</div>
-                    <div class="romanized-letter">Babba</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਭ</div>
-                    <div class="romanized-letter">Bhabha</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਮ</div>
-                    <div class="romanized-letter">Mamma</div>
-                </div>
-
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਯ</div>
-                    <div class="romanized-letter">Yayya</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਰ</div>
-                    <div class="romanized-letter">Rara</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਲ</div>
-                    <div class="romanized-letter">Lalla</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ਵ</div>
-                    <div class="romanized-letter">Vava</div>
-                </div>
-                <div class="letter-card">
-                    <div class="gurmukhi-letter">ੜ</div>
-                    <div class="romanized-letter">Rharha</div>
-                </div>
-            </div>
-
-            <div class="info-note"
-                data-en="These 35 letters are the foundation of reading and writing Punjabi in Gurmukhi."
-                data-pa="ਇਹ 35 ਅੱਖਰ ਗੁਰਮੁਖੀ ਵਿੱਚ ਪੰਜਾਬੀ ਪੜ੍ਹਨ ਅਤੇ ਲਿਖਣ ਦੀ ਬੁਨਿਆਦ ਹਨ।">
-                These 35 letters are the foundation of reading and writing Punjabi in Gurmukhi.
-            </div>
-
-            <h3 class="subsection-title" data-en="Punjabi Vowels / Laga Matra" data-pa="ਪੰਜਾਬੀ ਲਗਾਂ ਮਾਤਰਾਂ">
-                Punjabi Vowels / Laga Matra
-            </h3>
-
-            <p class="subsection-subtitle"
-                data-en="Laga matra are vowel signs added to Gurmukhi letters. They change the sound of a letter. Below, each example uses the letter ਕ."
-                data-pa="ਲਗਾਂ ਮਾਤਰਾਂ ਗੁਰਮੁਖੀ ਅੱਖਰਾਂ ਨਾਲ ਜੋੜੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਇਹ ਅੱਖਰ ਦੀ ਆਵਾਜ਼ ਬਦਲਦੀਆਂ ਹਨ। ਹੇਠਾਂ ਹਰ ਉਦਾਹਰਨ ਕ ਅੱਖਰ ਨਾਲ ਦਿੱਤੀ ਗਈ ਹੈ।">
-                Laga matra are vowel signs added to Gurmukhi letters. They change the sound of a letter.
-                Below, each example uses the letter ਕ.
+        <section class="start-learning-section">
+            <h2 class="section-title" data-en="Start Learning" data-pa="ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ">Start Learning</h2>
+            <p class="section-subtitle" data-en="Choose a beginner-friendly topic below to start learning Punjabi, Sikhi, Gurbani, or Sikh history." data-pa="ਪੰਜਾਬੀ, ਸਿੱਖੀ, ਗੁਰਬਾਣੀ, ਜਾਂ ਸਿੱਖ ਇਤਿਹਾਸ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਵਿਸ਼ਿਆਂ ਵਿੱਚੋਂ ਚੁਣੋ।">
+                Choose a beginner-friendly topic below to start learning Punjabi, Sikhi, Gurbani, or Sikh history.
             </p>
 
-            <div class="vowels-grid">
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕ</div>
-                    <div class="vowel-name" data-en="Mukta" data-pa="ਮੁਕਤਾ">Mukta</div>
-                    <div class="vowel-example" data-en="No symbol. Short “a” sound, like ka."
-                        data-pa="ਕੋਈ ਨਿਸ਼ਾਨ ਨਹੀਂ। ਛੋਟੀ “ਅ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕ।">No symbol. Short “a” sound, like ka.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕਾ</div>
-                    <div class="vowel-name" data-en="Kanna — ਾ" data-pa="ਕੰਨਾ — ਾ">Kanna — ਾ</div>
-                    <div class="vowel-example" data-en="Long “aa” sound, like kaa."
-                        data-pa="ਲੰਮੀ “ਆ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕਾ।">Long “aa” sound, like kaa.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕਿ</div>
-                    <div class="vowel-name" data-en="Sihari — ਿ" data-pa="ਸਿਹਾਰੀ — ਿ">Sihari — ਿ</div>
-                    <div class="vowel-example" data-en="Short “i” sound, like ki."
-                        data-pa="ਛੋਟੀ “ਇ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕਿ।">Short “i” sound, like ki.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੀ</div>
-                    <div class="vowel-name" data-en="Bihari — ੀ" data-pa="ਬਿਹਾਰੀ — ੀ">Bihari — ੀ</div>
-                    <div class="vowel-example" data-en="Long “ee” sound, like kee."
-                        data-pa="ਲੰਮੀ “ਈ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੀ।">Long “ee” sound, like kee.</div>
-                </div>
-
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੁ</div>
-                    <div class="vowel-name" data-en="Aunkar — ੁ" data-pa="ਔਂਕੜ — ੁ">Aunkar — ੁ</div>
-                    <div class="vowel-example" data-en="Short “u” sound, like ku."
-                        data-pa="ਛੋਟੀ “ਉ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੁ।">Short “u” sound, like ku.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੂ</div>
-                    <div class="vowel-name" data-en="Dulainkar — ੂ" data-pa="ਦੁਲੈਂਕੜ — ੂ">Dulainkar — ੂ</div>
-                    <div class="vowel-example" data-en="Long “oo” sound, like koo."
-                        data-pa="ਲੰਮੀ “ਊ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੂ।">Long “oo” sound, like koo.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੇ</div>
-                    <div class="vowel-name" data-en="Lavan — ੇ" data-pa="ਲਾਂਵਾਂ — ੇ">Lavan — ੇ</div>
-                    <div class="vowel-example" data-en="“ay” sound, like kay."
-                        data-pa="“ਏ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੇ।">“ay” sound, like kay.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੈ</div>
-                    <div class="vowel-name" data-en="Dulavan — ੈ" data-pa="ਦੁਲਾਂਵਾਂ — ੈ">Dulavan — ੈ</div>
-                    <div class="vowel-example" data-en="“ai” sound, like kai."
-                        data-pa="“ਐ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੈ।">“ai” sound, like kai.</div>
-                </div>
-
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੋ</div>
-                    <div class="vowel-name" data-en="Hora — ੋ" data-pa="ਹੋੜਾ — ੋ">Hora — ੋ</div>
-                    <div class="vowel-example" data-en="“o” sound, like ko."
-                        data-pa="“ਓ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੋ।">“o” sound, like ko.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੌ</div>
-                    <div class="vowel-name" data-en="Kanaura — ੌ" data-pa="ਕਨੌੜਾ — ੌ">Kanaura — ੌ</div>
-                    <div class="vowel-example" data-en="“au” sound, like kau."
-                        data-pa="“ਔ” ਆਵਾਜ਼, ਜਿਵੇਂ ਕੌ।">“au” sound, like kau.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੰ</div>
-                    <div class="vowel-name" data-en="Tippi — ੰ" data-pa="ਟਿੱਪੀ — ੰ">Tippi — ੰ</div>
-                    <div class="vowel-example" data-en="Adds a nasal sound." data-pa="ਨੱਕੀ ਆਵਾਜ਼ ਜੋੜਦੀ ਹੈ।">
-                        Adds a nasal sound.</div>
-                </div>
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕਂ</div>
-                    <div class="vowel-name" data-en="Bindi — ਂ" data-pa="ਬਿੰਦੀ — ਂ">Bindi — ਂ</div>
-                    <div class="vowel-example" data-en="Also adds a nasal sound."
-                        data-pa="ਇਹ ਵੀ ਨੱਕੀ ਆਵਾਜ਼ ਜੋੜਦੀ ਹੈ।">Also adds a nasal sound.</div>
-                </div>
-
-                <div class="vowel-card">
-                    <div class="vowel-symbol">ਕੱ</div>
-                    <div class="vowel-name" data-en="Adhak — ੱ" data-pa="ਅੱਧਕ — ੱ">Adhak — ੱ</div>
-                    <div class="vowel-example" data-en="Doubles or stresses the next consonant sound."
-                        data-pa="ਅਗਲੀ ਧੁਨੀ ਨੂੰ ਦੋਹਰਾ ਜਾਂ ਜ਼ੋਰਦਾਰ ਕਰਦਾ ਹੈ।">Doubles or stresses the next consonant sound.</div>
-                </div>
-            </div>
-
-            <div class="info-note"
-                data-en="Once you know the 35 letters, these vowels help you start reading real Punjabi words."
-                data-pa="ਜਦੋਂ ਤੁਸੀਂ 35 ਅੱਖਰ ਜਾਣ ਲੈਂਦੇ ਹੋ, ਇਹ ਮਾਤਰਾਂ ਤੁਹਾਨੂੰ ਅਸਲੀ ਪੰਜਾਬੀ ਸ਼ਬਦ ਪੜ੍ਹਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀਆਂ ਹਨ।">
-                Once you know the 35 letters, these vowels help you start reading real Punjabi words.
-            </div>
-        </div>
-    </section>
-
-    <section id="gurus" class="content-section">
-        <h2 class="section-title" data-en="The 10 Sikh Gurus" data-pa="10 ਸਿੱਖ ਗੁਰੂ">The 10 Sikh Gurus</h2>
-
-        <p class="section-subtitle"
-            data-en="The Sikh Gurus are the spiritual teachers who shaped Sikhi and guided the Sikh community."
-            data-pa="ਸਿੱਖ ਗੁਰੂ ਉਹ ਆਤਮਕ ਅਧਿਆਪਕ ਹਨ ਜਿਨ੍ਹਾਂ ਨੇ ਸਿੱਖੀ ਨੂੰ ਰੂਪ ਦਿੱਤਾ ਅਤੇ ਸਿੱਖ ਕੌਮ ਨੂੰ ਰਾਹ ਦਿਖਾਇਆ।">
-            The Sikh Gurus are the spiritual teachers who shaped Sikhi and guided the Sikh community.
-        </p>
-
-        <div class="gurus-container">
-            <div class="gurus-list">
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-nanak-dev-ji.jpg" alt="Guru Nanak Dev Ji">
-                    <div>
-                        <div class="guru-number" data-en="1st Guru" data-pa="ਪਹਿਲੇ ਗੁਰੂ">1st Guru</div>
-                        <h3>Guru Nanak Dev Ji</h3>
-                        <p data-en="Founder of Sikhi and teacher of Ik Oankar, equality, truthful living, and devotion to God."
-                            data-pa="ਸਿੱਖੀ ਦੇ ਸੰਸਥਾਪਕ ਅਤੇ ਇਕ ਓਅੰਕਾਰ, ਸਮਾਨਤਾ, ਸੱਚੀ ਜੀਵਨ ਸ਼ੈਲੀ, ਅਤੇ ਰੱਬ ਨਾਲ ਪ੍ਰੇਮ ਦੇ ਉਪਦੇਸ਼ਕ।">
-                            Founder of Sikhi and teacher of Ik Oankar, equality, truthful living, and devotion to God.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-angad-dev-ji.jpg" alt="Guru Angad Dev Ji">
-                    <div>
-                        <div class="guru-number" data-en="2nd Guru" data-pa="ਦੂਜੇ ਗੁਰੂ">2nd Guru</div>
-                        <h3>Guru Angad Dev Ji</h3>
-                        <p data-en="Strengthened the Sikh community and helped develop and promote the Gurmukhi script."
-                            data-pa="ਸਿੱਖ ਕੌਮ ਨੂੰ ਮਜ਼ਬੂਤ ਕੀਤਾ ਅਤੇ ਗੁਰਮੁਖੀ ਲਿਪੀ ਨੂੰ ਵਿਕਸਿਤ ਅਤੇ ਪ੍ਰਚਲਿਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।">
-                            Strengthened the Sikh community and helped develop and promote the Gurmukhi script.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-amar-das-ji.jpg" alt="Guru Amar Das Ji">
-                    <div>
-                        <div class="guru-number" data-en="3rd Guru" data-pa="ਤੀਜੇ ਗੁਰੂ">3rd Guru</div>
-                        <h3>Guru Amar Das Ji</h3>
-                        <p data-en="Promoted equality, seva, langar, and rejected social discrimination."
-                            data-pa="ਸਮਾਨਤਾ, ਸੇਵਾ, ਲੰਗਰ ਨੂੰ ਪ੍ਰਚਾਰਿਆ ਅਤੇ ਸਮਾਜਕ ਭੇਦਭਾਵ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।">
-                            Promoted equality, seva, langar, and rejected social discrimination.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-ram-das-ji.jpg" alt="Guru Ram Das Ji">
-                    <div>
-                        <div class="guru-number" data-en="4th Guru" data-pa="ਚੌਥੇ ਗੁਰੂ">4th Guru</div>
-                        <h3>Guru Ram Das Ji</h3>
-                        <p data-en="Founded the city of Amritsar and helped grow the Sikh community."
-                            data-pa="ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਹਿਰ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ ਅਤੇ ਸਿੱਖ ਕੌਮ ਦੇ ਵਿਕਾਸ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।">
-                            Founded the city of Amritsar and helped grow the Sikh community.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-arjan-dev-ji.jpg" alt="Guru Arjan Dev Ji">
-                    <div>
-                        <div class="guru-number" data-en="5th Guru" data-pa="ਪੰਜਵੇਂ ਗੁਰੂ">5th Guru</div>
-                        <h3>Guru Arjan Dev Ji</h3>
-                        <p data-en="Compiled the Adi Granth and built Harmandir Sahib as a central place of worship."
-                            data-pa="ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸੰਪਾਦਨਾ ਕੀਤੀ ਅਤੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਕੇਂਦਰੀ ਧਾਰਮਿਕ ਸਥਾਨ ਵਜੋਂ ਬਣਾਇਆ।">
-                            Compiled the Adi Granth and built Harmandir Sahib as a central place of worship.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-hargobind-sahib-ji.jpg" alt="Guru Hargobind Sahib Ji">
-                    <div>
-                        <div class="guru-number" data-en="6th Guru" data-pa="ਛੇਵੇਂ ਗੁਰੂ">6th Guru</div>
-                        <h3>Guru Hargobind Sahib Ji</h3>
-                        <p data-en="Taught the balance of spiritual and worldly responsibility through the idea of Miri-Piri."
-                            data-pa="ਮੀਰੀ-ਪੀਰੀ ਦੇ ਵਿਚਾਰ ਰਾਹੀਂ ਆਤਮਕ ਅਤੇ ਦੁਨਿਆਵੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਸੰਤੁਲਨ ਸਿਖਾਇਆ।">
-                            Taught the balance of spiritual and worldly responsibility through the idea of Miri-Piri.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-har-rai-ji.jpg" alt="Guru Har Rai Ji">
-                    <div>
-                        <div class="guru-number" data-en="7th Guru" data-pa="ਸੱਤਵੇਂ ਗੁਰੂ">7th Guru</div>
-                        <h3>Guru Har Rai Ji</h3>
-                        <p data-en="Known for compassion, humility, and service while continuing to guide the Sikh Panth."
-                            data-pa="ਦਇਆ, ਨਿਮਰਤਾ, ਅਤੇ ਸੇਵਾ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਸਿੱਖ ਪੰਥ ਨੂੰ ਰਾਹ ਦਿਖਾਉਂਦੇ ਰਹੇ।">
-                            Known for compassion, humility, and service while continuing to guide the Sikh Panth.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-har-krishan-ji.jpg" alt="Guru Har Krishan Ji">
-                    <div>
-                        <div class="guru-number" data-en="8th Guru" data-pa="ਅੱਠਵੇਂ ਗੁਰੂ">8th Guru</div>
-                        <h3>Guru Har Krishan Ji</h3>
-                        <p data-en="Remembered for kindness, healing, and serving people during suffering and illness."
-                            data-pa="ਦੁੱਖ ਅਤੇ ਬਿਮਾਰੀ ਦੇ ਸਮੇਂ ਲੋਕਾਂ ਦੀ ਸੇਵਾ, ਦਇਆ, ਅਤੇ ਚੰਗਿਆਈ ਲਈ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।">
-                            Remembered for kindness, healing, and serving people during suffering and illness.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-tegh-bahadur-ji.jpg" alt="Guru Tegh Bahadur Ji">
-                    <div>
-                        <div class="guru-number" data-en="9th Guru" data-pa="ਨੌਵੇਂ ਗੁਰੂ">9th Guru</div>
-                        <h3>Guru Tegh Bahadur Ji</h3>
-                        <p data-en="Remembered for defending religious freedom and standing against oppression."
-                            data-pa="ਧਾਰਮਿਕ ਆਜ਼ਾਦੀ ਦੀ ਰੱਖਿਆ ਅਤੇ ਜ਼ੁਲਮ ਦੇ ਵਿਰੁੱਧ ਖੜ੍ਹੇ ਹੋਣ ਲਈ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।">
-                            Remembered for defending religious freedom and standing against oppression.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="guru-card">
-                    <img class="guru-image" src="images/guru-gobind-singh-ji.jpg" alt="Guru Gobind Singh Ji">
-                    <div>
-                        <div class="guru-number" data-en="10th Guru" data-pa="ਦਸਵੇਂ ਗੁਰੂ">10th Guru</div>
-                        <h3>Guru Gobind Singh Ji</h3>
-                        <p data-en="Founded the Khalsa and declared Guru Granth Sahib Ji as the eternal Guru of the Sikhs."
-                            data-pa="ਖਾਲਸਾ ਪੰਥ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ ਅਤੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਨੂੰ ਸਿੱਖਾਂ ਦਾ ਸਦੀਵੀ ਗੁਰੂ ਘੋਸ਼ਿਤ ਕੀਤਾ।">
-                            Founded the Khalsa and declared Guru Granth Sahib Ji as the eternal Guru of the Sikhs.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="info-note"
-                data-en="After Guru Gobind Singh Ji, the Guru Granth Sahib Ji became the eternal Guru of the Sikhs."
-                data-pa="ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਤੋਂ ਬਾਅਦ, ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਸਿੱਖਾਂ ਦੇ ਸਦੀਵੀ ਗੁਰੂ ਬਣੇ।">
-                After Guru Gobind Singh Ji, the Guru Granth Sahib Ji became the eternal Guru of the Sikhs.
-            </div>
-        </div>
-    </section>
-
-    <section id="mool-mantar" class="content-section">
-        <h2 class="section-title" data-en="Mool Mantar" data-pa="ਮੂਲ ਮੰਤਰ">Mool Mantar</h2>
-
-        <p class="section-subtitle"
-            data-en="The Mool Mantar is the opening teaching of Guru Granth Sahib Ji and one of the most important foundations of Sikhi."
-            data-pa="ਮੂਲ ਮੰਤਰ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਸ਼ੁਰੂਆਤੀ ਸਿੱਖਿਆ ਹੈ ਅਤੇ ਸਿੱਖੀ ਦੀ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਬੁਨਿਆਦਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।">
-            The Mool Mantar is the opening teaching of Guru Granth Sahib Ji and one of the most important foundations of
-            Sikhi.
-        </p>
-
-        <div class="mool-mantar-container">
-            <div class="mool-mantar-main">
-                <div class="mool-mantar-gurmukhi">
-                    ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ<br>
-                    ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ॥
-                </div>
-
-                <div class="mool-mantar-romanized">
-                    Ik Oankar, Sat Naam, Karta Purakh, Nirbhau, Nirvair,<br>
-                    Akaal Moorat, Ajooni, Saibhang, Gur Prasad.
-                </div>
-            </div>
-
-            <div class="mool-lines">
-                <div class="mool-line-card">
-                    <h3>ੴ</h3>
-                    <div class="romanized">Ik Oankar</div>
-                    <p data-en="There is One Universal Creator / One God."
-                        data-pa="ਇੱਕ ਸਰਬ ਵਿਆਪਕ ਰਚਨਹਾਰ / ਇੱਕ ਰੱਬ ਹੈ।">There is One Universal Creator / One God.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਸਤਿ ਨਾਮੁ</h3>
-                    <div class="romanized">Sat Naam</div>
-                    <p data-en="God’s Name is Truth / Eternal Truth." data-pa="ਰੱਬ ਦਾ ਨਾਮ ਸੱਚ ਹੈ / ਸਦੀਵੀ ਸੱਚ।">
-                        God’s Name is Truth / Eternal Truth.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਕਰਤਾ ਪੁਰਖੁ</h3>
-                    <div class="romanized">Karta Purakh</div>
-                    <p data-en="The Creator Being — the One who creates and sustains everything."
-                        data-pa="ਰਚਨਹਾਰ ਹਸਤੀ — ਜੋ ਸਭ ਕੁਝ ਬਣਾਉਂਦਾ ਅਤੇ ਸੰਭਾਲਦਾ ਹੈ।">The Creator Being — the One who creates and sustains everything.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਨਿਰਭਉ</h3>
-                    <div class="romanized">Nirbhau</div>
-                    <p data-en="Without fear." data-pa="ਡਰ ਤੋਂ ਰਹਿਤ।">Without fear.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਨਿਰਵੈਰੁ</h3>
-                    <div class="romanized">Nirvair</div>
-                    <p data-en="Without hate, hostility, or enmity." data-pa="ਨਫ਼ਰਤ, ਵੈਰ, ਜਾਂ ਦੁਸ਼ਮਣੀ ਤੋਂ ਰਹਿਤ।">
-                        Without hate, hostility, or enmity.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਅਕਾਲ ਮੂਰਤਿ</h3>
-                    <div class="romanized">Akaal Moorat</div>
-                    <p data-en="Timeless form — beyond death and time." data-pa="ਅਕਾਲ ਸਰੂਪ — ਮੌਤ ਅਤੇ ਸਮੇਂ ਤੋਂ ਪਰੇ।">
-                        Timeless form — beyond death and time.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਅਜੂਨੀ</h3>
-                    <div class="romanized">Ajooni</div>
-                    <p data-en="Not born — beyond the cycle of birth." data-pa="ਜਨਮ ਤੋਂ ਰਹਿਤ — ਜਨਮ ਮਰਨ ਦੇ ਚੱਕਰ ਤੋਂ ਪਰੇ।">
-                        Not born — beyond the cycle of birth.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਸੈਭੰ</h3>
-                    <div class="romanized">Saibhang</div>
-                    <p data-en="Self-existent — existing by itself, not created by anyone else."
-                        data-pa="ਆਪਣੇ ਆਪ ਤੋਂ ਮੌਜੂਦ — ਕਿਸੇ ਹੋਰ ਵੱਲੋਂ ਬਣਾਇਆ ਨਹੀਂ ਗਿਆ।">Self-existent — existing by itself, not created by anyone else.</p>
-                </div>
-                <div class="mool-line-card">
-                    <h3>ਗੁਰ ਪ੍ਰਸਾਦਿ</h3>
-                    <div class="romanized">Gur Prasad</div>
-                    <p data-en="Known through the Guru’s grace." data-pa="ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।">
-                        Known through the Guru’s grace.</p>
-                </div>
-            </div>
-
-            <div class="info-note"
-                data-en="Simple summary: The Mool Mantar describes the One Creator as truthful, fearless, without hate, timeless, unborn, self-existent, and known through the Guru’s grace."
-                data-pa="ਸੌਖਾ ਸਾਰ: ਮੂਲ ਮੰਤਰ ਇੱਕ ਰਚਨਹਾਰ ਨੂੰ ਸੱਚਾ, ਨਿਰਭਉ, ਨਿਰਵੈਰ, ਅਕਾਲ, ਅਜੂਨੀ, ਸੈਭੰ, ਅਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਜਾਣਿਆ ਜਾਣ ਵਾਲਾ ਦੱਸਦਾ ਹੈ।">
-                Simple summary: The Mool Mantar describes the One Creator as truthful, fearless, without hate, timeless,
-                unborn, self-existent, and known through the Guru’s grace.
-            </div>
-        </div>
-    </section>
-
-    <section id="sikh-history" class="content-section">
-        <h2 class="section-title" data-en="Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ">
-            Sikh History
-        </h2>
-
-        <p class="section-subtitle"
-            data-en="Sikh history is the story of the Gurus, the Sikh community, and the values of truth, equality, courage, service, and devotion to Waheguru."
-            data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਸਿੱਖ ਕੌਮ, ਅਤੇ ਸੱਚ, ਸਮਾਨਤਾ, ਹਿੰਮਤ, ਸੇਵਾ, ਅਤੇ ਵਾਹਿਗੁਰੂ ਨਾਲ ਪ੍ਰੇਮ ਦੇ ਮੁੱਲਾਂ ਦੀ ਕਹਾਣੀ ਹੈ।">
-            Sikh history is the story of the Gurus, the Sikh community, and the values of truth, equality, courage,
-            service, and devotion to Waheguru.
-        </p>
-
-        <div class="history-container">
-            <div class="history-intro">
-                <h3 data-en="A Simple Overview" data-pa="ਇੱਕ ਸੌਖੀ ਝਲਕ">A Simple Overview</h3>
-
-                <p data-en="Sikhi began with Guru Nanak Dev Ji in Punjab in the 1400s. His message centered on Ik Oankar, honest living, equality, remembering God, and serving others. Over time, the Sikh Gurus built a community based on Naam, seva, justice, courage, and standing against oppression."
-                    data-pa="ਸਿੱਖੀ ਦੀ ਸ਼ੁਰੂਆਤ 1400ਵਿਆਂ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨਾਲ ਹੋਈ। ਉਨ੍ਹਾਂ ਦਾ ਸੰਦੇਸ਼ ਇਕ ਓਅੰਕਾਰ, ਇਮਾਨਦਾਰ ਜੀਵਨ, ਸਮਾਨਤਾ, ਰੱਬ ਨੂੰ ਯਾਦ ਕਰਨਾ, ਅਤੇ ਹੋਰਾਂ ਦੀ ਸੇਵਾ ਕਰਨ ਤੇ ਕੇਂਦਰਿਤ ਸੀ। ਸਮੇਂ ਦੇ ਨਾਲ, ਸਿੱਖ ਗੁਰੂਆਂ ਨੇ ਨਾਮ, ਸੇਵਾ, ਇਨਸਾਫ਼, ਹਿੰਮਤ, ਅਤੇ ਜ਼ੁਲਮ ਦੇ ਵਿਰੁੱਧ ਖੜ੍ਹੇ ਹੋਣ ਤੇ ਆਧਾਰਿਤ ਕੌਮ ਬਣਾਈ।">
-                    Sikhi began with Guru Nanak Dev Ji in Punjab in the 1400s. His message centered on Ik Oankar, honest
-                    living, equality, remembering God, and serving others. Over time, the Sikh Gurus built a community
-                    based on Naam, seva, justice, courage, and standing against oppression.
-                </p>
-
-                <br>
-
-                <p data-en="Sikh history is not just a list of dates. It is the story of how spiritual teachings turned into a living community, how the Gurus guided people through difficult times, and how Sikhs continued to protect faith, freedom, and human dignity."
-                    data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਸਿਰਫ਼ ਤਾਰੀਖਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਹੈ। ਇਹ ਕਹਾਣੀ ਹੈ ਕਿ ਆਤਮਕ ਸਿੱਖਿਆਵਾਂ ਕਿਵੇਂ ਇੱਕ ਜੀਵੰਤ ਕੌਮ ਬਣੀਆਂ, ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਮੁਸ਼ਕਲ ਸਮਿਆਂ ਵਿੱਚ ਲੋਕਾਂ ਨੂੰ ਕਿਵੇਂ ਰਾਹ ਦਿਖਾਇਆ, ਅਤੇ ਸਿੱਖਾਂ ਨੇ ਧਰਮ, ਆਜ਼ਾਦੀ, ਅਤੇ ਮਨੁੱਖੀ ਇੱਜ਼ਤ ਦੀ ਰੱਖਿਆ ਕਿਵੇਂ ਜਾਰੀ ਰੱਖੀ।">
-                    Sikh history is not just a list of dates. It is the story of how spiritual teachings turned into a
-                    living community, how the Gurus guided people through difficult times, and how Sikhs continued to
-                    protect faith, freedom, and human dignity.
-                </p>
-            </div>
-
-            <div class="history-timeline">
-                <div class="history-card">
-                    <div class="history-year" data-en="1469" data-pa="1469">1469</div>
-                    <h3 data-en="Birth of Guru Nanak Dev Ji" data-pa="ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਜਨਮ">Birth of Guru Nanak Dev Ji</h3>
-                    <p data-en="Guru Nanak Dev Ji, the founder of Sikhi, was born in Punjab. He taught that there is One Creator, that all people are equal, and that a truthful life should include Naam Japna, Kirat Karni, and Vand Chakna — remembering God, earning honestly, and sharing with others."
-                        data-pa="ਸਿੱਖੀ ਦੇ ਸੰਸਥਾਪਕ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪੰਜਾਬ ਵਿੱਚ ਜਨਮੇ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਸਿਖਾਇਆ ਕਿ ਇਕ ਰਚਨਹਾਰ ਹੈ, ਸਾਰੇ ਲੋਕ ਬਰਾਬਰ ਹਨ, ਅਤੇ ਸੱਚੇ ਜੀਵਨ ਵਿੱਚ ਨਾਮ ਜਪਣਾ, ਕਿਰਤ ਕਰਨੀ, ਅਤੇ ਵੰਡ ਛਕਣਾ ਸ਼ਾਮਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ — ਰੱਬ ਨੂੰ ਯਾਦ ਕਰਨਾ, ਇਮਾਨਦਾਰੀ ਨਾਲ ਕਮਾਈ ਕਰਨੀ, ਅਤੇ ਹੋਰਾਂ ਨਾਲ ਸਾਂਝ ਪਾਉਣੀ।">
-                        Guru Nanak Dev Ji, the founder of Sikhi, was born in Punjab. He taught that there is One
-                        Creator, that all people are equal, and that a truthful life should include Naam Japna, Kirat
-                        Karni, and Vand Chakna — remembering God, earning honestly, and sharing with others.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1500s" data-pa="1500ਵਿਆਂ">1500s</div>
-                    <h3 data-en="Growth of the Sikh Community" data-pa="ਸਿੱਖ ਕੌਮ ਦਾ ਵਿਕਾਸ">Growth of the Sikh Community</h3>
-                    <p data-en="After Guru Nanak Dev Ji, the next Gurus continued building the Sikh Panth. Guru Angad Dev Ji helped strengthen the Gurmukhi script, Guru Amar Das Ji promoted equality and langar, and Guru Ram Das Ji helped establish the city of Amritsar."
-                        data-pa="ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਬਾਅਦ, ਅਗਲੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੇ ਸਿੱਖ ਪੰਥ ਨੂੰ ਬਣਾਉਣਾ ਜਾਰੀ ਰੱਖਿਆ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਗੁਰਮੁਖੀ ਲਿਪੀ ਨੂੰ ਮਜ਼ਬੂਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕੀਤੀ, ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਸਮਾਨਤਾ ਅਤੇ ਲੰਗਰ ਨੂੰ ਪ੍ਰਚਾਰਿਆ, ਅਤੇ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਹਿਰ ਦੀ ਸਥਾਪਨਾ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।">
-                        After Guru Nanak Dev Ji, the next Gurus continued building the Sikh Panth. Guru Angad Dev Ji
-                        helped strengthen the Gurmukhi script, Guru Amar Das Ji promoted equality and langar, and Guru
-                        Ram Das Ji helped establish the city of Amritsar.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1577" data-pa="1577">1577</div>
-                    <h3 data-en="Founding of Amritsar" data-pa="ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸਥਾਪਨਾ">Founding of Amritsar</h3>
-                    <p data-en="Amritsar became one of the most important centers of Sikh life. It later became home to Harmandir Sahib, also known as the Golden Temple, which remains one of the most important Sikh places of worship."
-                        data-pa="ਅੰਮ੍ਰਿਤਸਰ ਸਿੱਖ ਜੀਵਨ ਦੇ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਕੇਂਦਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬਣਿਆ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਹਰਿਮੰਦਰ ਸਾਹਿਬ, ਜਿਸ ਨੂੰ ਗੋਲਡਨ ਟੈਂਪਲ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਦਾ ਘਰ ਬਣਿਆ। ਇਹ ਅੱਜ ਵੀ ਸਿੱਖਾਂ ਦੇ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਧਾਰਮਿਕ ਸਥਾਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।">
-                        Amritsar became one of the most important centers of Sikh life. It later became home to
-                        Harmandir Sahib, also known as the Golden Temple, which remains one of the most important Sikh
-                        places of worship.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1604" data-pa="1604">1604</div>
-                    <h3 data-en="Adi Granth Installed" data-pa="ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸਥਾਪਨਾ">Adi Granth Installed</h3>
-                    <p data-en="Guru Arjan Dev Ji compiled the Adi Granth and installed it in Harmandir Sahib. This made Gurbani central to Sikh life and gave the Sikh community a spiritual foundation based on the revealed Word."
-                        data-pa="ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸੰਪਾਦਨਾ ਕੀਤੀ ਅਤੇ ਇਸ ਨੂੰ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਿੱਚ ਸਥਾਪਿਤ ਕੀਤਾ। ਇਸ ਨਾਲ ਗੁਰਬਾਣੀ ਸਿੱਖ ਜੀਵਨ ਦਾ ਕੇਂਦਰ ਬਣੀ ਅਤੇ ਸਿੱਖ ਕੌਮ ਨੂੰ ਬਾਣੀ ਤੇ ਆਧਾਰਿਤ ਆਤਮਕ ਬੁਨਿਆਦ ਮਿਲੀ।">
-                        Guru Arjan Dev Ji compiled the Adi Granth and installed it in Harmandir Sahib. This made Gurbani
-                        central to Sikh life and gave the Sikh community a spiritual foundation based on the revealed
-                        Word.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1606" data-pa="1606">1606</div>
-                    <h3 data-en="Shaheedi of Guru Arjan Dev Ji" data-pa="ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਸ਼ਹੀਦੀ">Shaheedi of Guru Arjan Dev Ji</h3>
-                    <p data-en="Guru Arjan Dev Ji became the first Sikh Guru to be martyred. His shaheedi deeply shaped Sikh history and strengthened the Sikh commitment to truth, faith, and standing firm even under oppression."
-                        data-pa="ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਸ਼ਹੀਦ ਹੋਣ ਵਾਲੇ ਪਹਿਲੇ ਸਿੱਖ ਗੁਰੂ ਬਣੇ। ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਹੀਦੀ ਨੇ ਸਿੱਖ ਇਤਿਹਾਸ ਨੂੰ ਡੂੰਘਾ ਰੂਪ ਦਿੱਤਾ ਅਤੇ ਸੱਚ, ਧਰਮ, ਅਤੇ ਜ਼ੁਲਮ ਹੇਠ ਵੀ ਡਟੇ ਰਹਿਣ ਦੀ ਸਿੱਖ ਵਚਨਬੱਧਤਾ ਨੂੰ ਮਜ਼ਬੂਤ ਕੀਤਾ।">
-                        Guru Arjan Dev Ji became the first Sikh Guru to be martyred. His shaheedi deeply shaped Sikh
-                        history and strengthened the Sikh commitment to truth, faith, and standing firm even under
-                        oppression.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1606–1644" data-pa="1606–1644">1606–1644</div>
-                    <h3 data-en="Guru Hargobind Sahib Ji and Miri-Piri" data-pa="ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਅਤੇ ਮੀਰੀ-ਪੀਰੀ">Guru Hargobind Sahib Ji and Miri-Piri</h3>
-                    <p data-en="Guru Hargobind Sahib Ji taught the idea of Miri-Piri, the balance between spiritual life and worldly responsibility. He showed that Sikhs should be spiritually devoted while also being ready to protect justice and defend the oppressed."
-                        data-pa="ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਮੀਰੀ-ਪੀਰੀ ਦਾ ਵਿਚਾਰ ਸਿਖਾਇਆ, ਜੋ ਆਤਮਕ ਜੀਵਨ ਅਤੇ ਦੁਨਿਆਵੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਸੰਤੁਲਨ ਹੈ। ਉਨ੍ਹਾਂ ਨੇ ਦਿਖਾਇਆ ਕਿ ਸਿੱਖ ਆਤਮਕ ਤੌਰ ਤੇ ਜੁੜੇ ਰਹਿਣ ਦੇ ਨਾਲ ਇਨਸਾਫ਼ ਦੀ ਰੱਖਿਆ ਅਤੇ ਪੀੜਤਾਂ ਦੀ ਸਹਾਇਤਾ ਲਈ ਵੀ ਤਿਆਰ ਰਹਿਣ।">
-                        Guru Hargobind Sahib Ji taught the idea of Miri-Piri, the balance between spiritual life and
-                        worldly responsibility. He showed that Sikhs should be spiritually devoted while also being
-                        ready to protect justice and defend the oppressed.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1675" data-pa="1675">1675</div>
-                    <h3 data-en="Shaheedi of Guru Tegh Bahadur Ji" data-pa="ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਦੀ ਸ਼ਹੀਦੀ">Shaheedi of Guru Tegh Bahadur Ji</h3>
-                    <p data-en="Guru Tegh Bahadur Ji gave his life defending religious freedom. His sacrifice is remembered as one of the greatest examples of standing up for the rights of others, even people from a different religious background."
-                        data-pa="ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨੇ ਧਾਰਮਿਕ ਆਜ਼ਾਦੀ ਦੀ ਰੱਖਿਆ ਲਈ ਆਪਣੀ ਜਾਨ ਦਿੱਤੀ। ਉਨ੍ਹਾਂ ਦੀ ਕੁਰਬਾਨੀ ਹੋਰਾਂ ਦੇ ਹੱਕਾਂ ਲਈ ਖੜ੍ਹੇ ਹੋਣ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਮਿਸਾਲਾਂ ਵਿੱਚੋਂ ਇੱਕ ਵਜੋਂ ਯਾਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਭਾਵੇਂ ਉਹ ਲੋਕ ਕਿਸੇ ਹੋਰ ਧਰਮ ਨਾਲ ਸਬੰਧਤ ਸਨ।">
-                        Guru Tegh Bahadur Ji gave his life defending religious freedom. His sacrifice is remembered as
-                        one of the greatest examples of standing up for the rights of others, even people from a
-                        different religious background.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1699" data-pa="1699">1699</div>
-                    <h3 data-en="Creation of the Khalsa" data-pa="ਖਾਲਸਾ ਦੀ ਸਥਾਪਨਾ">Creation of the Khalsa</h3>
-                    <p data-en="Guru Gobind Singh Ji created the Khalsa on Vaisakhi in 1699. The Khalsa was formed as a community committed to courage, discipline, equality, devotion, and defending righteousness. This moment became one of the most important turning points in Sikh history."
-                        data-pa="ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ 1699 ਵਿੱਚ ਵਿਸਾਖੀ ਦੇ ਦਿਨ ਖਾਲਸਾ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ। ਖਾਲਸਾ ਹਿੰਮਤ, ਅਨੁਸ਼ਾਸਨ, ਸਮਾਨਤਾ, ਭਗਤੀ, ਅਤੇ ਧਰਮ ਦੀ ਰੱਖਿਆ ਲਈ ਵਚਨਬੱਧ ਕੌਮ ਵਜੋਂ ਬਣਾਇਆ ਗਿਆ। ਇਹ ਪਲ ਸਿੱਖ ਇਤਿਹਾਸ ਦੇ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਮੋੜਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬਣਿਆ।">
-                        Guru Gobind Singh Ji created the Khalsa on Vaisakhi in 1699. The Khalsa was formed as a
-                        community committed to courage, discipline, equality, devotion, and defending righteousness.
-                        This moment became one of the most important turning points in Sikh history.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1708" data-pa="1708">1708</div>
-                    <h3 data-en="Guru Granth Sahib Ji Becomes Eternal Guru" data-pa="ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਸਦੀਵੀ ਗੁਰੂ ਬਣੇ">Guru Granth Sahib Ji Becomes Eternal Guru</h3>
-                    <p data-en="Guru Gobind Singh Ji declared Guru Granth Sahib Ji as the eternal Guru of the Sikhs. From that point forward, Sikhs were guided by Guru Granth Sahib Ji and the collective Sikh community, known as the Guru Panth."
-                        data-pa="ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਨੂੰ ਸਿੱਖਾਂ ਦਾ ਸਦੀਵੀ ਗੁਰੂ ਘੋਸ਼ਿਤ ਕੀਤਾ। ਉਸ ਸਮੇਂ ਤੋਂ ਸਿੱਖ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਅਤੇ ਸਿੱਖ ਕੌਮ, ਜਿਸ ਨੂੰ ਗੁਰੂ ਪੰਥ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਦੀ ਰਹਿਨੁਮਾਈ ਹੇਠ ਰਹੇ।">
-                        Guru Gobind Singh Ji declared Guru Granth Sahib Ji as the eternal Guru of the Sikhs. From that
-                        point forward, Sikhs were guided by Guru Granth Sahib Ji and the collective Sikh community,
-                        known as the Guru Panth.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="Early 1700s" data-pa="1700ਵਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ">Early 1700s</div>
-                    <h3 data-en="Banda Singh Bahadur" data-pa="ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ">Banda Singh Bahadur</h3>
-                    <p data-en="Banda Singh Bahadur led Sikhs in the early 1700s and challenged unjust rule in Punjab. He is remembered for fighting oppression and for giving land rights to farmers, which was a major change in the social order of the time."
-                        data-pa="ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ 1700ਵਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਸਿੱਖਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਪੰਜਾਬ ਵਿੱਚ ਅਨਿਆਇਕ ਰਾਜ ਨੂੰ ਚੁਣੌਤੀ ਦਿੱਤੀ। ਉਹ ਜ਼ੁਲਮ ਦੇ ਵਿਰੁੱਧ ਲੜਨ ਅਤੇ ਕਿਸਾਨਾਂ ਨੂੰ ਜ਼ਮੀਨੀ ਹੱਕ ਦੇਣ ਲਈ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ, ਜੋ ਉਸ ਸਮੇਂ ਦੀ ਸਮਾਜਕ ਵਿਵਸਥਾ ਵਿੱਚ ਵੱਡਾ ਬਦਲਾਅ ਸੀ।">
-                        Banda Singh Bahadur led Sikhs in the early 1700s and challenged unjust rule in Punjab. He is
-                        remembered for fighting oppression and for giving land rights to farmers, which was a major
-                        change in the social order of the time.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1700s" data-pa="1700ਵਿਆਂ">1700s</div>
-                    <h3 data-en="The Sikh Misls" data-pa="ਸਿੱਖ ਮਿਸਲਾਂ">The Sikh Misls</h3>
-                    <p data-en="After years of hardship and persecution, Sikhs organized into groups known as misls. These groups helped protect Sikh communities and eventually became powerful forces in Punjab. The misl period showed Sikh resilience, organization, and survival."
-                        data-pa="ਸਾਲਾਂ ਦੀਆਂ ਮੁਸ਼ਕਲਾਂ ਅਤੇ ਜ਼ੁਲਮ ਤੋਂ ਬਾਅਦ, ਸਿੱਖ ਮਿਸਲਾਂ ਨਾਮਕ ਜਥਿਆਂ ਵਿੱਚ ਸੰਗਠਿਤ ਹੋਏ। ਇਨ੍ਹਾਂ ਜਥਿਆਂ ਨੇ ਸਿੱਖ ਕੌਮਾਂ ਦੀ ਰੱਖਿਆ ਕੀਤੀ ਅਤੇ ਆਖ਼ਿਰਕਾਰ ਪੰਜਾਬ ਵਿੱਚ ਤਾਕਤਵਰ ਸ਼ਕਤੀਆਂ ਬਣੇ। ਮਿਸਲਾਂ ਦਾ ਸਮਾਂ ਸਿੱਖ ਦ੍ਰਿੜਤਾ, ਸੰਗਠਨ, ਅਤੇ ਜੀਵਨ-ਬਚਾਅ ਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ।">
-                        After years of hardship and persecution, Sikhs organized into groups known as misls. These
-                        groups helped protect Sikh communities and eventually became powerful forces in Punjab. The misl
-                        period showed Sikh resilience, organization, and survival.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1799–1839" data-pa="1799–1839">1799–1839</div>
-                    <h3 data-en="Maharaja Ranjit Singh and the Sikh Empire" data-pa="ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਸਿੱਖ ਰਾਜ">Maharaja Ranjit Singh and the Sikh Empire</h3>
-                    <p data-en="Maharaja Ranjit Singh united much of Punjab and built the Sikh Empire. His rule is remembered for military strength, religious tolerance, and patronage of important Sikh places, including Harmandir Sahib."
-                        data-pa="ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਪੰਜਾਬ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਨੂੰ ਇਕੱਠਾ ਕੀਤਾ ਅਤੇ ਸਿੱਖ ਰਾਜ ਬਣਾਇਆ। ਉਨ੍ਹਾਂ ਦਾ ਰਾਜ ਫੌਜੀ ਤਾਕਤ, ਧਾਰਮਿਕ ਸਹਿਣਸ਼ੀਲਤਾ, ਅਤੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਸਮੇਤ ਮਹੱਤਵਪੂਰਨ ਸਿੱਖ ਸਥਾਨਾਂ ਦੀ ਸੇਵਾ ਲਈ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।">
-                        Maharaja Ranjit Singh united much of Punjab and built the Sikh Empire. His rule is remembered
-                        for military strength, religious tolerance, and patronage of important Sikh places, including
-                        Harmandir Sahib.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1849" data-pa="1849">1849</div>
-                    <h3 data-en="Punjab Comes Under British Rule" data-pa="ਪੰਜਾਬ ਬ੍ਰਿਟਿਸ਼ ਰਾਜ ਹੇਠ ਆਇਆ">Punjab Comes Under British Rule</h3>
-                    <p data-en="After the Anglo-Sikh wars, Punjab was annexed by the British in 1849. This began a new period of Sikh history shaped by colonial rule, military service, migration, reform movements, and new political challenges."
-                        data-pa="ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗਾਂ ਤੋਂ ਬਾਅਦ, 1849 ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਬ੍ਰਿਟਿਸ਼ ਰਾਜ ਵਿੱਚ ਮਿਲਾ ਲਿਆ ਗਿਆ। ਇਸ ਨਾਲ ਸਿੱਖ ਇਤਿਹਾਸ ਦਾ ਇੱਕ ਨਵਾਂ ਦੌਰ ਸ਼ੁਰੂ ਹੋਇਆ, ਜਿਸ ਤੇ ਕੌਲੋਨੀਅਲ ਰਾਜ, ਫੌਜੀ ਸੇਵਾ, ਪਰਵਾਸ, ਸੁਧਾਰ ਲਹਿਰਾਂ, ਅਤੇ ਨਵੀਆਂ ਰਾਜਨੀਤਿਕ ਚੁਣੌਤੀਆਂ ਦਾ ਪ੍ਰਭਾਵ ਪਿਆ।">
-                        After the Anglo-Sikh wars, Punjab was annexed by the British in 1849. This began a new period of
-                        Sikh history shaped by colonial rule, military service, migration, reform movements, and new
-                        political challenges.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1900s" data-pa="1900ਵਿਆਂ">1900s</div>
-                    <h3 data-en="Gurdwara Reform Movement" data-pa="ਗੁਰਦੁਆਰਾ ਸੁਧਾਰ ਲਹਿਰ">Gurdwara Reform Movement</h3>
-                    <p data-en="In the early 1900s, Sikhs worked to take control of gurdwaras and manage them according to Sikh principles. The Gurdwara Reform Movement became an important part of modern Sikh history and community organization."
-                        data-pa="1900ਵਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ, ਸਿੱਖਾਂ ਨੇ ਗੁਰਦੁਆਰਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਆਪਣੇ ਹੱਥ ਵਿੱਚ ਲੈਣ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਿੱਖ ਸਿਧਾਂਤਾਂ ਅਨੁਸਾਰ ਚਲਾਉਣ ਲਈ ਕੰਮ ਕੀਤਾ। ਗੁਰਦੁਆਰਾ ਸੁਧਾਰ ਲਹਿਰ ਆਧੁਨਿਕ ਸਿੱਖ ਇਤਿਹਾਸ ਅਤੇ ਕੌਮੀ ਸੰਗਠਨ ਦਾ ਮਹੱਤਵਪੂਰਨ ਹਿੱਸਾ ਬਣੀ।">
-                        In the early 1900s, Sikhs worked to take control of gurdwaras and manage them according to Sikh
-                        principles. The Gurdwara Reform Movement became an important part of modern Sikh history and
-                        community organization.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="1947" data-pa="1947">1947</div>
-                    <h3 data-en="Partition of Punjab" data-pa="ਪੰਜਾਬ ਦੀ ਵੰਡ">Partition of Punjab</h3>
-                    <p data-en="The partition of India in 1947 divided Punjab and caused massive displacement, violence, and loss. Many Sikhs were forced to leave their homes in West Punjab and rebuild their lives in India and other parts of the world."
-                        data-pa="1947 ਵਿੱਚ ਭਾਰਤ ਦੀ ਵੰਡ ਨੇ ਪੰਜਾਬ ਨੂੰ ਵੰਡ ਦਿੱਤਾ ਅਤੇ ਵੱਡੇ ਪੱਧਰ ਤੇ ਉਜਾੜਾ, ਹਿੰਸਾ, ਅਤੇ ਨੁਕਸਾਨ ਹੋਇਆ। ਕਈ ਸਿੱਖਾਂ ਨੂੰ ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਆਪਣੇ ਘਰ ਛੱਡਣੇ ਪਏ ਅਤੇ ਭਾਰਤ ਅਤੇ ਦੁਨੀਆ ਦੇ ਹੋਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਆਪਣੀ ਜ਼ਿੰਦਗੀ ਮੁੜ ਬਣਾਉਣੀ ਪਈ।">
-                        The partition of India in 1947 divided Punjab and caused massive displacement, violence, and
-                        loss. Many Sikhs were forced to leave their homes in West Punjab and rebuild their lives in
-                        India and other parts of the world.
-                    </p>
-                </div>
-
-                <div class="history-card">
-                    <div class="history-year" data-en="Modern Era" data-pa="ਆਧੁਨਿਕ ਦੌਰ">Modern Era</div>
-                    <h3 data-en="Sikhs Around the World" data-pa="ਦੁਨੀਆ ਭਰ ਦੇ ਸਿੱਖ">Sikhs Around the World</h3>
-                    <p data-en="Today, Sikhs live across the world, including India, Canada, the United Kingdom, the United States, Australia, and many other countries. Sikh communities continue to build gurdwaras, serve langar, preserve Punjabi and Gurbani, and share Sikh values globally."
-                        data-pa="ਅੱਜ ਸਿੱਖ ਦੁਨੀਆ ਭਰ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ, ਜਿਵੇਂ ਭਾਰਤ, ਕੈਨੇਡਾ, ਯੂਨਾਈਟਡ ਕਿੰਗਡਮ, ਸੰਯੁਕਤ ਰਾਜ, ਆਸਟ੍ਰੇਲੀਆ, ਅਤੇ ਕਈ ਹੋਰ ਦੇਸ਼। ਸਿੱਖ ਕੌਮਾਂ ਗੁਰਦੁਆਰੇ ਬਣਾਉਣ, ਲੰਗਰ ਦੀ ਸੇਵਾ ਕਰਨ, ਪੰਜਾਬੀ ਅਤੇ ਗੁਰਬਾਣੀ ਨੂੰ ਸੰਭਾਲਣ, ਅਤੇ ਸਿੱਖ ਮੁੱਲਾਂ ਨੂੰ ਦੁਨੀਆ ਭਰ ਵਿੱਚ ਸਾਂਝਾ ਕਰਨ ਦਾ ਕੰਮ ਜਾਰੀ ਰੱਖਦੀਆਂ ਹਨ।">
-                        Today, Sikhs live across the world, including India, Canada, the United Kingdom, the United
-                        States, Australia, and many other countries. Sikh communities continue to build gurdwaras, serve
-                        langar, preserve Punjabi and Gurbani, and share Sikh values globally.
-                    </p>
-                </div>
-            </div>
-
-            <div class="history-values">
-                <h3 data-en="Core Values Seen in Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ ਦਿਖਣ ਵਾਲੇ ਮੁੱਖ ਮੁੱਲ">
-                    Core Values Seen in Sikh History
-                </h3>
-
-                <div class="values-grid">
-                    <div class="value-card">
-                        <h4 data-en="Equality" data-pa="ਸਮਾਨਤਾ">Equality</h4>
-                        <p data-en="Sikh history repeatedly teaches that all people are spiritually equal, regardless of caste, gender, wealth, race, or social status."
-                            data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਵਾਰ-ਵਾਰ ਸਿਖਾਉਂਦਾ ਹੈ ਕਿ ਸਾਰੇ ਲੋਕ ਆਤਮਕ ਤੌਰ ਤੇ ਬਰਾਬਰ ਹਨ, ਚਾਹੇ ਜਾਤ, ਲਿੰਗ, ਧਨ, ਨਸਲ, ਜਾਂ ਸਮਾਜਕ ਦਰਜਾ ਕੋਈ ਵੀ ਹੋਵੇ।">
-                            Sikh history repeatedly teaches that all people are spiritually equal, regardless of caste,
-                            gender, wealth, race, or social status.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Seva" data-pa="ਸੇਵਾ">Seva</h4>
-                        <p data-en="Selfless service is a major part of Sikh life. Langar, helping others, and serving the sangat are all examples of seva."
-                            data-pa="ਨਿਸ਼ਕਾਮ ਸੇਵਾ ਸਿੱਖ ਜੀਵਨ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਹੈ। ਲੰਗਰ, ਹੋਰਾਂ ਦੀ ਮਦਦ ਕਰਨੀ, ਅਤੇ ਸੰਗਤ ਦੀ ਸੇਵਾ ਕਰਨੀ ਸੇਵਾ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।">
-                            Selfless service is a major part of Sikh life. Langar, helping others, and serving the
-                            sangat are all examples of seva.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Courage" data-pa="ਹਿੰਮਤ">Courage</h4>
-                        <p data-en="Sikh history shows the importance of standing against injustice and protecting people who are being oppressed."
-                            data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਅਨਿਆਇ ਦੇ ਵਿਰੁੱਧ ਖੜ੍ਹੇ ਹੋਣ ਅਤੇ ਪੀੜਤ ਲੋਕਾਂ ਦੀ ਰੱਖਿਆ ਕਰਨ ਦੀ ਮਹੱਤਤਾ ਦਿਖਾਉਂਦਾ ਹੈ।">
-                            Sikh history shows the importance of standing against injustice and protecting people who
-                            are being oppressed.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Naam" data-pa="ਨਾਮ">Naam</h4>
-                        <p data-en="Remembering Waheguru and living truthfully are central Sikh teachings that appear throughout Sikh history."
-                            data-pa="ਵਾਹਿਗੁਰੂ ਨੂੰ ਯਾਦ ਕਰਨਾ ਅਤੇ ਸੱਚੇ ਤਰੀਕੇ ਨਾਲ ਜੀਉਣਾ ਕੇਂਦਰੀ ਸਿੱਖ ਸਿੱਖਿਆਵਾਂ ਹਨ ਜੋ ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ ਵਾਰ-ਵਾਰ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ।">
-                            Remembering Waheguru and living truthfully are central Sikh teachings that appear throughout
-                            Sikh history.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Justice" data-pa="ਇਨਸਾਫ਼">Justice</h4>
-                        <p data-en="Sikhi teaches that spirituality is connected to action. Sikh history includes many examples of defending human dignity and fairness."
-                            data-pa="ਸਿੱਖੀ ਸਿਖਾਉਂਦੀ ਹੈ ਕਿ ਆਤਮਕਤਾ ਕਰਮ ਨਾਲ ਜੁੜੀ ਹੋਈ ਹੈ। ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ ਮਨੁੱਖੀ ਇੱਜ਼ਤ ਅਤੇ ਨਿਆਂ ਦੀ ਰੱਖਿਆ ਦੀਆਂ ਕਈ ਮਿਸਾਲਾਂ ਹਨ।">
-                            Sikhi teaches that spirituality is connected to action. Sikh history includes many examples
-                            of defending human dignity and fairness.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Community" data-pa="ਕੌਮ">Community</h4>
-                        <p data-en="The Sikh Panth grew through sangat, shared learning, collective service, and support for one another."
-                            data-pa="ਸਿੱਖ ਪੰਥ ਸੰਗਤ, ਸਾਂਝੀ ਸਿੱਖਿਆ, ਮਿਲਜੁਲ ਕੇ ਸੇਵਾ, ਅਤੇ ਇਕ ਦੂਜੇ ਦੇ ਸਹਾਰੇ ਰਾਹੀਂ ਵਧਿਆ।">
-                            The Sikh Panth grew through sangat, shared learning, collective service, and support for one
-                            another.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Resilience" data-pa="ਦ੍ਰਿੜਤਾ">Resilience</h4>
-                        <p data-en="Sikhs faced many difficult periods but continued to preserve their faith, identity, and values."
-                            data-pa="ਸਿੱਖਾਂ ਨੇ ਕਈ ਮੁਸ਼ਕਲ ਦੌਰ ਵੇਖੇ ਪਰ ਆਪਣਾ ਧਰਮ, ਪਹਿਚਾਣ, ਅਤੇ ਮੁੱਲ ਸੰਭਾਲਦੇ ਰਹੇ।">
-                            Sikhs faced many difficult periods but continued to preserve their faith, identity, and
-                            values.
-                        </p>
-                    </div>
-
-                    <div class="value-card">
-                        <h4 data-en="Learning" data-pa="ਸਿੱਖਿਆ">Learning</h4>
-                        <p data-en="Gurbani, Gurmukhi, kirtan, and Sikh history have always been important ways of passing knowledge to the next generation."
-                            data-pa="ਗੁਰਬਾਣੀ, ਗੁਰਮੁਖੀ, ਕੀਰਤਨ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਹਮੇਸ਼ਾ ਅਗਲੀ ਪੀੜ੍ਹੀ ਤੱਕ ਗਿਆਨ ਪਹੁੰਚਾਉਣ ਦੇ ਮਹੱਤਵਪੂਰਨ ਤਰੀਕੇ ਰਹੇ ਹਨ।">
-                            Gurbani, Gurmukhi, kirtan, and Sikh history have always been important ways of passing
-                            knowledge to the next generation.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="history-intro" style="margin-top: 35px;">
-                <h3 data-en="Why Sikh History Matters" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ">
-                    Why Sikh History Matters
-                </h3>
-
-                <p data-en="Sikh history helps explain why Sikhs value equality, service, courage, and faith so deeply. It shows how spiritual teachings were lived out through real people, real sacrifices, and real communities."
-                    data-pa="ਸਿੱਖ ਇਤਿਹਾਸ ਸਮਝਾਉਂਦਾ ਹੈ ਕਿ ਸਿੱਖ ਸਮਾਨਤਾ, ਸੇਵਾ, ਹਿੰਮਤ, ਅਤੇ ਧਰਮ ਨੂੰ ਇੰਨਾ ਡੂੰਘਾ ਕਿਉਂ ਮੰਨਦੇ ਹਨ। ਇਹ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਆਤਮਕ ਸਿੱਖਿਆਵਾਂ ਅਸਲੀ ਲੋਕਾਂ, ਅਸਲੀ ਕੁਰਬਾਨੀਆਂ, ਅਤੇ ਅਸਲੀ ਕੌਮਾਂ ਰਾਹੀਂ ਕਿਵੇਂ ਜੀਵੀਆਂ ਗਈਆਂ।">
-                    Sikh history helps explain why Sikhs value equality, service, courage, and faith so deeply. It shows
-                    how spiritual teachings were lived out through real people, real sacrifices, and real communities.
-                </p>
-
-                <br>
-
-                <p data-en="For beginners, the main point is simple: Sikh history is about living truthfully, remembering Waheguru, serving others, and standing for what is right."
-                    data-pa="ਸ਼ੁਰੂਆਤੀਆਂ ਲਈ ਮੁੱਖ ਗੱਲ ਸੌਖੀ ਹੈ: ਸਿੱਖ ਇਤਿਹਾਸ ਸੱਚੇ ਤਰੀਕੇ ਨਾਲ ਜੀਉਣ, ਵਾਹਿਗੁਰੂ ਨੂੰ ਯਾਦ ਕਰਨ, ਹੋਰਾਂ ਦੀ ਸੇਵਾ ਕਰਨ, ਅਤੇ ਸਹੀ ਗੱਲ ਲਈ ਖੜ੍ਹੇ ਹੋਣ ਬਾਰੇ ਹੈ।">
-                    For beginners, the main point is simple: Sikh history is about living truthfully, remembering
-                    Waheguru, serving others, and standing for what is right.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section id="topics" class="content-section">
-        <h2 class="section-title" data-en="What You Can Learn" data-pa="ਤੁਸੀਂ ਕੀ ਸਿੱਖ ਸਕਦੇ ਹੋ">What You Can Learn</h2>
-
-        <p class="section-subtitle"
-            data-en="Sikh Sphere is a learning hub for Punjabi language, Sikhi, Gurbani, and Sikh history."
-            data-pa="ਸਿੱਖ ਸਫੀਅਰ ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਸਿੱਖੀ, ਗੁਰਬਾਣੀ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਲਈ ਇੱਕ ਸਿੱਖਣ ਵਾਲਾ ਕੇਂਦਰ ਹੈ।">
-            Sikh Sphere is a learning hub for Punjabi language, Sikhi, Gurbani, and Sikh history.
-        </p>
-
-        <div class="topics">
-            <div class="topic-card">
-                <h3 data-en="Punjabi" data-pa="ਪੰਜਾਬੀ">Punjabi</h3>
-                <p data-en="Learn basic Punjabi words, letters, meanings, and phrases."
-                    data-pa="ਬੁਨਿਆਦੀ ਪੰਜਾਬੀ ਸ਼ਬਦ, ਅੱਖਰ, ਅਰਥ, ਅਤੇ ਵਾਕਾਂਸ਼ ਸਿੱਖੋ।">
-                    Learn basic Punjabi words, letters, meanings, and phrases.
-                </p>
-            </div>
-            <div class="topic-card">
-                <h3 data-en="Gurbani" data-pa="ਗੁਰਬਾਣੀ">Gurbani</h3>
-                <p data-en="Understand Gurbani lines, terms, and deeper meanings simply."
-                    data-pa="ਗੁਰਬਾਣੀ ਦੀਆਂ ਲਾਈਨਾਂ, ਸ਼ਬਦਾਂ, ਅਤੇ ਡੂੰਘੇ ਅਰਥਾਂ ਨੂੰ ਸੌਖੇ ਤਰੀਕੇ ਨਾਲ ਸਮਝੋ।">
-                    Understand Gurbani lines, terms, and deeper meanings simply.
-                </p>
-            </div>
-            <div class="topic-card">
-                <h3 data-en="Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ">Sikh History</h3>
-                <p data-en="Learn about the Gurus, Sikh events, and important places."
-                    data-pa="ਗੁਰੂ ਸਾਹਿਬਾਨ, ਸਿੱਖ ਘਟਨਾਵਾਂ, ਅਤੇ ਮਹੱਤਵਪੂਰਨ ਸਥਾਨਾਂ ਬਾਰੇ ਸਿੱਖੋ।">
-                    Learn about the Gurus, Sikh events, and important places.
-                </p>
-            </div>
-            <div class="topic-card">
-                <h3 data-en="Sikh Concepts" data-pa="ਸਿੱਖ ਵਿਚਾਰ">Sikh Concepts</h3>
-                <p data-en="Understand ideas like Ik Oankar, Mool Mantar, Seva, and Simran."
-                    data-pa="ਇਕ ਓਅੰਕਾਰ, ਮੂਲ ਮੰਤਰ, ਸੇਵਾ, ਅਤੇ ਸਿਮਰਨ ਵਰਗੇ ਵਿਚਾਰਾਂ ਨੂੰ ਸਮਝੋ।">
-                    Understand ideas like Ik Oankar, Mool Mantar, Seva, and Simran.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="content-section">
-        <h2 class="section-title" data-en="About This Website" data-pa="ਇਸ ਵੈੱਬਸਾਈਟ ਬਾਰੇ">
-            About This Website
-        </h2>
-
-        <p class="section-subtitle"
-            data-en="Sikh Sphere is made to help beginners learn Punjabi, Sikhi, Gurbani, and Sikh history in a simple and organized way."
-            data-pa="ਸਿੱਖ ਸਫੀਅਰ ਸ਼ੁਰੂਆਤੀਆਂ ਨੂੰ ਪੰਜਾਬੀ, ਸਿੱਖੀ, ਗੁਰਬਾਣੀ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਸੌਖੇ ਅਤੇ ਸੁਚੱਜੇ ਤਰੀਕੇ ਨਾਲ ਸਿੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਨ ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ।">
-            Sikh Sphere is made to help beginners learn Punjabi, Sikhi, Gurbani, and Sikh history in a simple and organized way.
-        </p>
-
-        <div class="about-container">
-            <div class="about-main-card">
-                <h3 data-en="Why I Made Sikh Sphere" data-pa="ਮੈਂ ਸਿੱਖ ਸਫੀਅਰ ਕਿਉਂ ਬਣਾਇਆ">
-                    Why I Made Sikh Sphere
-                </h3>
-
-                <p data-en="Many people want to learn more about Punjabi, Sikhi, and Sikh history, but the information can sometimes feel scattered, complicated, or hard to understand. Sikh Sphere brings the basics together in one clean learning space."
-                    data-pa="ਬਹੁਤ ਸਾਰੇ ਲੋਕ ਪੰਜਾਬੀ, ਸਿੱਖੀ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਬਾਰੇ ਹੋਰ ਸਿੱਖਣਾ ਚਾਹੁੰਦੇ ਹਨ, ਪਰ ਜਾਣਕਾਰੀ ਕਈ ਵਾਰ ਵਿਖਰੀ ਹੋਈ, ਔਖੀ, ਜਾਂ ਸਮਝਣ ਵਿੱਚ ਮੁਸ਼ਕਲ ਲੱਗਦੀ ਹੈ। ਸਿੱਖ ਸਫੀਅਰ ਬੁਨਿਆਦੀ ਗੱਲਾਂ ਨੂੰ ਇੱਕ ਸਾਫ਼ ਸਿੱਖਣ ਵਾਲੀ ਜਗ੍ਹਾ ਵਿੱਚ ਇਕੱਠਾ ਕਰਦਾ ਹੈ।">
-                    Many people want to learn more about Punjabi, Sikhi, and Sikh history, but the information can sometimes feel scattered, complicated, or hard to understand. Sikh Sphere brings the basics together in one clean learning space.
-                </p>
-
-                <p data-en="The goal is to explain important topics in a beginner-friendly way, using simple wording, clear sections, and helpful examples."
-                    data-pa="ਮਕਸਦ ਇਹ ਹੈ ਕਿ ਮਹੱਤਵਪੂਰਨ ਵਿਸ਼ਿਆਂ ਨੂੰ ਸ਼ੁਰੂਆਤੀਆਂ ਲਈ ਸੌਖੇ ਤਰੀਕੇ ਨਾਲ ਸਮਝਾਇਆ ਜਾਵੇ, ਸਧਾਰਨ ਸ਼ਬਦਾਂ, ਸਾਫ਼ ਭਾਗਾਂ, ਅਤੇ ਮਦਦਗਾਰ ਉਦਾਹਰਨਾਂ ਨਾਲ।">
-                    The goal is to explain important topics in a beginner-friendly way, using simple wording, clear sections, and helpful examples.
-                </p>
-            </div>
-
-            <div class="about-grid">
-                <div class="about-card">
-                    <h3 data-en="Beginner Friendly" data-pa="ਸ਼ੁਰੂਆਤੀਆਂ ਲਈ ਆਸਾਨ">Beginner Friendly</h3>
-                    <p data-en="Every section is written to be simple, clear, and easy to follow, even if you are just starting."
-                        data-pa="ਹਰ ਭਾਗ ਸਧਾਰਨ, ਸਾਫ਼, ਅਤੇ ਸਮਝਣ ਵਿੱਚ ਆਸਾਨ ਤਰੀਕੇ ਨਾਲ ਲਿਖਿਆ ਗਿਆ ਹੈ, ਭਾਵੇਂ ਤੁਸੀਂ ਹੁਣੇ ਹੀ ਸ਼ੁਰੂ ਕਰ ਰਹੇ ਹੋ।">
-                        Every section is written to be simple, clear, and easy to follow, even if you are just starting.
-                    </p>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-en="Punjabi Learning" data-pa="ਪੰਜਾਬੀ ਸਿੱਖਣਾ">Punjabi Learning</h3>
-                    <p data-en="Learn Gurmukhi letters, Punjabi words, pronunciation, and basic meanings step by step."
-                        data-pa="ਗੁਰਮੁਖੀ ਅੱਖਰ, ਪੰਜਾਬੀ ਸ਼ਬਦ, ਉਚਾਰਨ, ਅਤੇ ਬੁਨਿਆਦੀ ਅਰਥ ਕਦਮ-ਦਰ-ਕਦਮ ਸਿੱਖੋ।">
-                        Learn Gurmukhi letters, Punjabi words, pronunciation, and basic meanings step by step.
-                    </p>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-en="Sikhi Concepts" data-pa="ਸਿੱਖੀ ਦੇ ਵਿਚਾਰ">Sikhi Concepts</h3>
-                    <p data-en="Understand ideas like Ik Oankar, Mool Mantar, Seva, Simran, Sangat, and living truthfully."
-                        data-pa="ਇਕ ਓਅੰਕਾਰ, ਮੂਲ ਮੰਤਰ, ਸੇਵਾ, ਸਿਮਰਨ, ਸੰਗਤ, ਅਤੇ ਸੱਚੇ ਜੀਵਨ ਵਰਗੇ ਵਿਚਾਰਾਂ ਨੂੰ ਸਮਝੋ।">
-                        Understand ideas like Ik Oankar, Mool Mantar, Seva, Simran, Sangat, and living truthfully.
-                    </p>
-                </div>
-
-                <div class="about-card">
+            <div class="learning-grid">
+                <a class="learning-card" href="/punjabi-alphabet.html">
+                    <h3 data-en="Punjabi Alphabet" data-pa="ਪੰਜਾਬੀ ਅੱਖਰ">Punjabi Alphabet</h3>
+                    <p data-en="Learn Gurmukhi letters, vowel marks, and basic Punjabi reading." data-pa="ਗੁਰਮੁਖੀ ਅੱਖਰ, ਲਗਾਂ ਮਾਤਰਾਂ, ਅਤੇ ਬੁਨਿਆਦੀ ਪੰਜਾਬੀ ਪੜ੍ਹਨਾ ਸਿੱਖੋ।">Learn Gurmukhi letters, vowel marks, and basic Punjabi reading.</p>
+                </a>
+
+                <a class="learning-card" href="/mool-mantar-meaning.html">
+                    <h3 data-en="Mool Mantar Meaning" data-pa="ਮੂਲ ਮੰਤਰ ਦੇ ਅਰਥ">Mool Mantar Meaning</h3>
+                    <p data-en="Understand the Mool Mantar with Gurmukhi, pronunciation, and English meaning." data-pa="ਗੁਰਮੁਖੀ, ਉਚਾਰਨ, ਅਤੇ ਅਰਥਾਂ ਨਾਲ ਮੂਲ ਮੰਤਰ ਨੂੰ ਸਮਝੋ।">Understand the Mool Mantar with Gurmukhi, pronunciation, and English meaning.</p>
+                </a>
+
+                <a class="learning-card" href="/10-sikh-gurus.html">
+                    <h3 data-en="10 Sikh Gurus" data-pa="10 ਸਿੱਖ ਗੁਰੂ">10 Sikh Gurus</h3>
+                    <p data-en="Learn the names, order, and simple history of the Sikh Gurus." data-pa="ਸਿੱਖ ਗੁਰੂਆਂ ਦੇ ਨਾਮ, ਕ੍ਰਮ, ਅਤੇ ਸੌਖਾ ਇਤਿਹਾਸ ਸਿੱਖੋ।">Learn the names, order, and simple history of the Sikh Gurus.</p>
+                </a>
+
+                <a class="learning-card" href="/sikh-history.html">
                     <h3 data-en="Sikh History" data-pa="ਸਿੱਖ ਇਤਿਹਾਸ">Sikh History</h3>
-                    <p data-en="Learn about the Gurus, important events, Sikh values, and how Sikh history shaped the Panth."
-                        data-pa="ਗੁਰੂ ਸਾਹਿਬਾਨ, ਮਹੱਤਵਪੂਰਨ ਘਟਨਾਵਾਂ, ਸਿੱਖ ਮੁੱਲਾਂ, ਅਤੇ ਸਿੱਖ ਇਤਿਹਾਸ ਨੇ ਪੰਥ ਨੂੰ ਕਿਵੇਂ ਰੂਪ ਦਿੱਤਾ, ਇਸ ਬਾਰੇ ਸਿੱਖੋ।">
-                        Learn about the Gurus, important events, Sikh values, and how Sikh history shaped the Panth.
-                    </p>
-                </div>
+                    <p data-en="Explore a simple timeline of major Sikh history events." data-pa="ਮੁੱਖ ਸਿੱਖ ਇਤਿਹਾਸਕ ਘਟਨਾਵਾਂ ਦੀ ਸੌਖੀ ਝਲਕ ਵੇਖੋ।">Explore a simple timeline of major Sikh history events.</p>
+                </a>
             </div>
+        </section>
 
-            <div class="about-main-card">
-                <h3 data-en="The Main Goal" data-pa="ਮੁੱਖ ਮਕਸਦ">The Main Goal</h3>
-
-                <p data-en="Sikh Sphere is not meant to replace deep study, sangat, or learning from trusted teachers. It is meant to be a starting point — a simple place where someone can begin learning and build confidence."
-                    data-pa="ਸਿੱਖ ਸਫੀਅਰ ਡੂੰਘੇ ਅਧਿਐਨ, ਸੰਗਤ, ਜਾਂ ਭਰੋਸੇਯੋਗ ਅਧਿਆਪਕਾਂ ਤੋਂ ਸਿੱਖਣ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ। ਇਹ ਇੱਕ ਸ਼ੁਰੂਆਤੀ ਜਗ੍ਹਾ ਹੈ — ਜਿੱਥੇ ਕੋਈ ਸੌਖੇ ਤਰੀਕੇ ਨਾਲ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰ ਸਕੇ ਅਤੇ ਆਪਣਾ ਭਰੋਸਾ ਵਧਾ ਸਕੇ।">
-                    Sikh Sphere is not meant to replace deep study, sangat, or learning from trusted teachers. It is meant to be a starting point — a simple place where someone can begin learning and build confidence.
-                </p>
-            </div>
-        </div>
-    </section>
+    </main>
 
     <footer>
         <p data-en="© 2026 Sikh Sphere. Built for learning." data-pa="© 2026 ਸਿੱਖ ਸਫੀਅਰ। ਸਿੱਖਣ ਲਈ ਬਣਾਇਆ ਗਿਆ।">
@@ -1029,5 +120,4 @@
     <script src="script.js"></script>
 
 </body>
-
 </html>

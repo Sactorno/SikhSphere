@@ -69,7 +69,7 @@ nav {
     gap: 20px;
 }
 
-nav button {
+nav a.nav-link {
     background: none;
     border: none;
     color: white;
@@ -78,13 +78,14 @@ nav button {
     font-family: Arial, sans-serif;
     font-weight: 600;
     padding-bottom: 5px;
+    text-decoration: none;
 }
 
-nav button:hover {
+nav a.nav-link:hover {
     color: #f2c94c;
 }
 
-nav button.active-nav {
+nav a.nav-link.active-nav {
     color: #f2c94c;
     font-weight: 800;
     border-bottom: 2px solid #f2c94c;
@@ -119,56 +120,43 @@ nav .language-toggle:active {
     box-shadow: 0 2px 0 #9f6b12, 0 5px 12px rgba(0, 0, 0, 0.22);
 }
 
-main,
-.content-section.active {
+main {
     flex: 1;
 }
 
+/* Homepage specific seamless background */
+#home-page {
+    background-color: #f8f3e8;
+    background-image:
+        /* Fade at the bottom for readability of the grid */
+        linear-gradient(
+            to bottom,
+            rgba(248, 243, 232, 0) 50%,
+            rgba(248, 243, 232, 0.85) 85%,
+            rgba(248, 243, 232, 1) 100%
+        ),
+        /* Fade on the left for the hero text */
+        linear-gradient(
+            to right,
+            rgba(248, 243, 232, 0.9) 0%,
+            rgba(248, 243, 232, 0.4) 50%,
+            rgba(248, 243, 232, 0.4) 100%
+        ),
+        url("images/golden-temple-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hero section adjusted to move text left and reduce height to pull grid up */
 .hero {
-    min-height: calc(100vh - 90px);
-    padding: 90px 4%;
+    min-height: 65vh; /* Reduced from 80vh to bring the grid up */
+    padding: 40px 4%; /* Changed side padding from 8% to 4% to move text left */
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-}
-
-.hero-with-image {
-    position: relative;
-    overflow: hidden;
-    background: #f8f3e8;
-}
-
-.hero-bg-image {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    opacity: 0.65;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.hero-with-image::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to right,
-        rgba(248, 243, 232, 0.72),
-        rgba(248, 243, 232, 0.35),
-        rgba(248, 243, 232, 0.55)
-    );
-    z-index: 1;
-    pointer-events: none;
-}
-
-.hero-with-image .hero-text,
-.hero-with-image .hero-card {
-    position: relative;
-    z-index: 2;
+    justify-content: flex-start;
 }
 
 .hero-text {
@@ -189,6 +177,10 @@ main,
     max-width: 780px;
 }
 
+.start-learning-section {
+    padding: 20px 8% 90px;
+}
+
 .button {
     display: inline-block;
     background: #d79b28;
@@ -206,28 +198,10 @@ main,
     background: #b87f16;
 }
 
-.hero-card {
-    background: rgba(255, 255, 255, 0.92);
-    padding: 35px;
-    border-radius: 18px;
-    box-shadow: 0 18px 40px rgba(0,0,0,0.10);
-    max-width: 390px;
-    backdrop-filter: blur(4px);
-}
-
-.hero-card h2 {
-    margin-bottom: 15px;
-    color: #1f2933;
-    font-size: 25px;
-}
-
-.hero-card p {
-    color: #555;
-    font-size: 17px;
-}
-
+/* Base sections for subpages */
 section {
     padding: 70px 8%;
+    scroll-margin-top: 140px; 
 }
 
 .section-title {
@@ -246,8 +220,6 @@ section {
 }
 
 .content-section {
-    display: none;
-    min-height: calc(100vh - 90px - 73px);
     position: relative;
     overflow: hidden;
     background-image: 
@@ -259,10 +231,7 @@ section {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-}
-
-.content-section.active {
-    display: block;
+    min-height: calc(100vh - 90px);
 }
 
 .alphabet-container,
@@ -277,6 +246,94 @@ section {
     box-shadow: 0 12px 30px rgba(85, 58, 20, 0.16);
     border: 1px solid #e2c98f;
     backdrop-filter: blur(4px);
+}
+
+/* HOMEPAGE GRID CSS */
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1150px;
+    margin: 0 auto 28px;
+}
+
+.learning-card {
+    background: rgba(245, 234, 210, 0.94);
+    border: 1px solid #d9bd7c;
+    border-radius: 24px;
+    padding: 26px;
+    text-align: center;
+    box-shadow: 0 10px 24px rgba(85, 58, 20, 0.12);
+    transition: 0.2s ease;
+    text-decoration: none;
+    display: block;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 244, 216, 0.96);
+    box-shadow: 0 14px 32px rgba(85, 58, 20, 0.18);
+}
+
+.learning-card h3 {
+    color: #1f2933;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.learning-card p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Sub-page classes */
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 28px;
+    margin-bottom: 40px;
+    align-items: stretch;
+}
+
+.intro-card {
+    background: #f5ead2;
+    border: 1px solid #d9bd7c;
+    border-radius: 18px;
+    padding: 26px;
+}
+
+.intro-card h2 {
+    color: #1f2933;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.intro-card p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.quick-facts {
+    background: #1f2933;
+    color: white;
+    border-radius: 18px;
+    padding: 26px;
+}
+
+.quick-facts h2 {
+    font-size: 26px;
+    margin-bottom: 14px;
+}
+
+.quick-facts ul {
+    padding-left: 22px;
+}
+
+.quick-facts li {
+    margin-bottom: 10px;
+    color: #f3f3f3;
 }
 
 .alphabet-grid {
@@ -381,6 +438,86 @@ section {
     font-size: 18px;
 }
 
+.reading-section {
+    margin-top: 45px;
+    background: #f5ead2;
+    border: 1px solid #d9bd7c;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.reading-section h2 {
+    color: #1f2933;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.reading-section p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.example-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.example-card {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid #d9bd7c;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.example-card .word {
+    font-size: 32px;
+    color: #1f2933;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.example-card .roman {
+    color: #d79b28;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.example-card .meaning {
+    color: #555;
+}
+
+.faq-section {
+    margin-top: 45px;
+}
+
+.faq-item {
+    background: #f5ead2;
+    border: 1px solid #d9bd7c;
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 16px;
+}
+
+.faq-item h3 {
+    color: #1f2933;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.faq-item p {
+    color: #555;
+    font-size: 16.5px;
+}
+
+.bottom-links {
+    margin-top: 40px;
+    text-align: center;
+}
+
 .gurus-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -433,6 +570,14 @@ section {
     font-size: 15.5px;
 }
 
+/* NEW ETERNAL GURU CARD CENTER CSS */
+.eternal-guru-card {
+    grid-column: 1 / -1; /* spans both columns of the grid */
+    max-width: 500px; /* limits width to look natural in the list */
+    margin: 0 auto; /* centers the card */
+    width: 100%;
+}
+
 .mool-mantar-main {
     background: #1f2933;
     color: white;
@@ -467,7 +612,7 @@ section {
     padding: 22px;
 }
 
-.mool-line-card h3 {
+.mool-line-card h2 {
     color: #1f2933;
     font-size: 24px;
     margin-bottom: 8px;
@@ -492,7 +637,7 @@ section {
     margin-bottom: 28px;
 }
 
-.history-intro h3 {
+.history-intro h3, .history-intro h2 {
     font-size: 26px;
     margin-bottom: 10px;
 }
@@ -533,7 +678,7 @@ section {
     margin-bottom: 12px;
 }
 
-.history-card h3 {
+.history-card h3, .history-card h2 {
     color: #1f2933;
     font-size: 23px;
     margin-bottom: 8px;
@@ -548,7 +693,7 @@ section {
     margin-top: 35px;
 }
 
-.history-values h3 {
+.history-values h3, .history-values h2 {
     text-align: center;
     color: #1f2933;
     font-size: 28px;
@@ -569,7 +714,7 @@ section {
     text-align: center;
 }
 
-.value-card h4 {
+.value-card h4, .value-card h3 {
     color: #d79b28;
     font-size: 20px;
     margin-bottom: 8px;
@@ -633,7 +778,7 @@ section {
     backdrop-filter: blur(4px);
 }
 
-.about-main-card h3 {
+.about-main-card h2, .about-main-card h3 {
     color: #1f2933;
     font-size: 28px;
     margin-bottom: 14px;
@@ -694,7 +839,7 @@ footer {
     color: white;
     text-align: center;
     padding: 25px;
-    margin-top: 0;
+    margin-top: auto;
 }
 
 /* Tablet */
@@ -735,11 +880,12 @@ footer {
     }
 
     .topics,
-    .values-grid {
+    .values-grid,
+    .learning-grid {
         grid-template-columns: 1fr;
     }
 
-    .about-grid {
+    .about-grid, .intro-grid, .example-grid {
         grid-template-columns: 1fr;
     }
 
@@ -757,6 +903,10 @@ footer {
 
     .gurus-list {
         grid-template-columns: 1fr;
+    }
+    
+    .eternal-guru-card {
+        max-width: 100%;
     }
 
     .gurmukhi-letter {
@@ -816,7 +966,94 @@ footer {
         border-radius: 22px;
     }
 
-    .about-card {
+    .about-card, .learning-card {
         padding: 22px;
     }
+}
+
+/* ==================================================
+INDIVIDUAL GURU PROFILE PAGE CSS
+================================================== */
+.guru-profile-hero {
+    text-align: center;
+    padding: 60px 8% 30px;
+    background: #f8f3e8;
+    border-bottom: 1px solid #e7d9bf;
+}
+
+.guru-profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #d79b28;
+    background: #fffaf0;
+    margin: 0 auto 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.guru-profile-hero h1 {
+    font-size: 46px;
+    color: #1f2933;
+    margin-bottom: 5px;
+}
+
+.guru-profile-hero .guru-number {
+    font-size: 18px;
+    color: #d79b28;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.guru-profile-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 8% 80px;
+    font-size: 19px;
+    color: #444;
+    line-height: 1.8;
+}
+
+.guru-profile-content h2 {
+    color: #1f2933;
+    font-size: 32px;
+    margin: 40px 0 18px;
+    border-bottom: 2px solid #e2c98f;
+    padding-bottom: 10px;
+}
+
+.guru-profile-content p {
+    margin-bottom: 22px;
+}
+
+.guru-profile-content ul {
+    margin-left: 25px;
+    margin-bottom: 22px;
+}
+
+.back-to-gurus {
+    display: inline-block;
+    margin-top: 50px;
+    color: #1f2933;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    border: 2px solid #1f2933;
+    padding: 10px 24px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.back-to-gurus:hover {
+    background: #1f2933;
+    color: white;
+}
+
+/* Ensure the a.guru-card links look exactly like the old div cards */
+a.guru-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
 }
